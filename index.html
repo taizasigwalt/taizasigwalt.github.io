@@ -66,7 +66,7 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 .faixa:hover .trilho{animation-play-state:paused}
 @keyframes rolar{to{transform:translateX(-50%)}}
 .logo-c{flex:none;position:relative;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#fff;margin-right:44px}
-.logo-c img{position:absolute;left:0;top:0;display:block}
+.logo-c img{display:block;width:100%;height:100%}
 
 .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding:0 24px}
 .case{text-align:center}
@@ -74,7 +74,7 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 .case:nth-child(2) .moldura{transform:rotate(2deg) translateY(-14px)}
 .moldura video{width:100%;aspect-ratio:9/16;object-fit:cover;border:1.5px solid var(--vinho);border-radius:22px;box-shadow:8px 8px 0 var(--areia);display:block;background:#000}
 .selo{position:absolute;left:-18px;top:-18px;width:60px;height:60px;border-radius:50%;overflow:hidden;border:2px solid var(--vinho);background:#fff}
-.selo img{position:absolute;left:0;top:0}
+.selo img{display:block;width:100%;height:100%}
 .marca-formato{position:absolute;right:-14px;top:16px;background:var(--off);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;color:var(--vinho);box-shadow:0 4px 14px #0003}
 .case h3{font:500 24px Fraunces,Georgia,serif;color:var(--vinho);margin:22px 0 4px}
 .case p{font-size:13px}
@@ -421,45 +421,45 @@ const DADOS = {
   ugc: ["c88be87145bc2d6c3f4688e904b8ce6b.jpg","761f280ca4d2a2ca3040c876826aad54.jpg","328af6f2b895f1455c7addde53739e91.jpg","849a7cf8e29abbb30aeb76b54591d72c.jpg","d1795823ef89b483aaa9899533368606.jpg","205969f0fe8821bf6d10dc02b2176d1d.jpg","9010272c0405a3cc3e5a3ff6f6dc44bc.jpg","c2d43badd73a42dcb62bc5e7e2d47fcc.jpg","4938246f8573de0fb77456c30b1bf9de.jpg","9e5ee6b3e8c77b486c1cbd2bb630c8d0.jpg","a14399f6aa1c43532029dbeb3fe380cc.jpg","09c519c27888a5435cb013b5f2491762.jpg"]
 };
 
-// Logos: [nome, arquivo no Canva, recorte [largura da imagem, x, y, lado], cor de fundo]
-const G = "f11d4ba5e787e2bb1d857e0d61923cae.png", H = "4d6b06fd8f800e91ed5fa14b48de6499.png";
+// Logos: [nome, arquivo]. Cada imagem midia/logo-*.png já vem quadrada, com a marca no centro.
 const MARCAS = [
-  ["Pantene","535ec01437634ac6787d975fb9a499e3.png"],["Neutrogena","733bad28c6e67a0d5df5183a91e97173.png"],["Braé","97956fd7355dd144f0404bbd974d64b4.png"],["Ela Up","b54db8c2ead928b2747ab315b481764f.png"],
-  ["L'Oréal Paris","aac0ac43eb10ce1a30f4db2b41cee2ba.png",[1182,505,376,240]],["Menela","2b2c27c18ee5f4b1741b250240736040.png",[735,368,691,486]],["Dermage","2607e9af8c3aeaa2bb5620877a058c37.png"],
-  ["Coca-Cola",H,[1135,359,343,200]],["Color Wow",H,[1135,116,523,160]],["Eudora",G,[607,291,293,155]],["Nivea","ec4ed595ae0518ce4473d5a0e1e1a637.png"],["Creamy",G,[607,79,469,128]],
-  ["Adcos","82278abc72035ffb83d364444630811d.png",0,"#fff"],["Queima Diária","7e069bf30a374fab818c23ce92565e10.png"],["Rite","c53c71d6c94d556bf152dbfeee7260d6.jpg"],["Dove",G,[607,494,114,155]],
-  ["Seda",G,[607,502,292,134]],["Gallo",G,[607,290,469,155]],["Don Cream",G,[607,79,114,158]],["Jacques Janine","a751a6b981fce2a91c73c0226fd7c525.png"],["Meu Psiquiatra","dcae57261c65ab0e99fcc8b0ad0a269a.jpg"],
-  ["Vizzela","6e10f380d4fd234b2323594d0d145b3d.png",0,"#fff"],["&Joy",G,[607,299,115,158]],["DenaVita",G,[607,499,473,170]],["Turbinei","83c0a153b48592557ec0bd64c7f05cf4.png",0,"#000"],["Koin",H,[1135,363,523,135]],
-  ["Blow","ea3367f087c0e595d0dd02b01fb7a7d3.png"],["Méliuz","9d3d0219889027ed8d3c744265b8eedc.png"]
+  ["Pantene","logo-pantene.png"],
+  ["Neutrogena","logo-neutrogena.png"],
+  ["Braé","logo-brae.png"],
+  ["Ela Up","logo-ela-up.png"],
+  ["L'Oréal Paris","logo-loreal.png"],
+  ["Menela","logo-menela.png"],
+  ["Dermage","logo-dermage.png"],
+  ["Coca-Cola","logo-coca-cola.png"],
+  ["Color Wow","logo-color-wow.png"],
+  ["Eudora","logo-eudora.png"],
+  ["Nivea","logo-nivea.png"],
+  ["Creamy","logo-creamy.png"],
+  ["Adcos","logo-adcos.png"],
+  ["Queima Diária","logo-queima-diaria.png"],
+  ["Rite","logo-rite.png"],
+  ["Dove","logo-dove.png"],
+  ["Seda","logo-seda.png"],
+  ["Gallo","logo-gallo.png"],
+  ["Don Cream","logo-don-cream.png"],
+  ["Jacques Janine","logo-jacques-janine.png"],
+  ["Meu Psiquiatra","logo-meu-psiquiatra.png"],
+  ["Vizzela","logo-vizzela.png"],
+  ["&Joy","logo-joy.png"],
+  ["DenaVita","logo-denavita.png"],
+  ["Turbinei","logo-turbinei.png"],
+  ["Koin","logo-koin.png"],
+  ["Blow","logo-blow.png"],
+  ["Méliuz","logo-meliuz.png"]
 ];
-
-// Ajuste de cada logo no círculo: [zoom, deslocamento x %, deslocamento y %, cor de fundo]
-const CINZA = "#f4f2f3";
-const AJUSTE = {
-  "Pantene":[1.1,0,0],"Neutrogena":[1.38,.3,0],"Braé":[1.42,-.5,0],"Ela Up":[1.13,0,1],
-  "L'Oréal Paris":[.9,0,0,"#ebe9ea"],"Menela":[1.15,-.5,-4],"Dermage":[1.05,0,-1.5],"Coca-Cola":[1,0,0,CINZA],
-  "Color Wow":[.96,0,-2.5,CINZA],"Eudora":[.92,0,0,CINZA],"Creamy":[1,0,-2,CINZA],"Adcos":[1.13,0,.5],
-  "Rite":[1.08,0,0],"Dove":[.92,-1,-1,CINZA],"Seda":[1,0,0,CINZA],"Gallo":[.9,-.5,2.5,CINZA],
-  "Don Cream":[.93,0,-6,CINZA],"&Joy":[.9,1.5,0,CINZA],"DenaVita":[.9,-.5,.5,CINZA],"Turbinei":[1.55,1.5,-2],
-  "Koin":[1,0,0,CINZA],"Blow":[1.32,-.5,-.5],"Méliuz":[1.05,-1.5,0]
-};
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const el = (tag, props = {}, ...filhos) => { const n = Object.assign(document.createElement(tag), props); n.append(...filhos); return n; };
 let en = false, nicho = 0;
 
 function logo(nome, classe) {
-  const [, arq, c, fundo] = MARCAS.find(m => m[0] === nome);
-  const box = el("span", { className: classe, title: nome }), img = el("img", { alt: nome, src: DADOS.canva + arq });
-  if (c) { const [w, x, y, l] = c; img.style.cssText = `max-width:none;width:${w/l*100}%;left:${-(x-l/2)/l*100}%;top:${-(y-l/2)/l*100}%`; }
-  else if (fundo) { box.style.background = fundo; img.style.cssText = "width:100%;height:100%;object-fit:contain;padding:8%"; }
-  else img.style.cssText = "width:100%;height:100%;object-fit:cover";
-  const [zoom = 1, dx = 0, dy = 0, cor] = AJUSTE[nome] || [];
-  if (cor) box.style.background = cor;
-  if (nome === "Turbinei") img.style.clipPath = "inset(0 0 29% 0)";  // esconde sobras do arquivo
-  const miolo = el("span", {}, img);
-  miolo.style.cssText = `position:absolute;inset:0;transform:translate(${dx}%,${dy}%) scale(${zoom})`;
-  box.append(miolo); return box;
+  const [, arq] = MARCAS.find(m => m[0] === nome);
+  return el("span", { className: classe, title: nome }, el("img", { alt: nome, src: DADOS.canva + arq }));
 }
 // cada trilho recebe a lista duas vezes para o movimento não ter emenda
 const dobrar = (alvo, lista, criar) => [0, 1].forEach(copia => lista.forEach(item => {
