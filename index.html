@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taíza Sigwalt · UGC Creator &amp; Influencer</title>
+<meta name="description" content="Storytelling estratégico que conecta marcas e pessoas. Vídeos UGC de tech, beleza, bem-estar e casa.">
+<!-- Prévia do link no WhatsApp: trocar MEU-LINK pelo endereço do site depois de publicar -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taíza Sigwalt · UGC Creator &amp; Influencer">
+<meta property="og:description" content="Vídeos UGC de tech, beleza, bem-estar e casa.">
+<meta property="og:url" content="https://taizasigwalt.github.io/">
+<meta property="og:image" content="https://taizasigwalt.github.io/midia/aa3ab371-fa00-459f-861f-3179b66747ea.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--off:#FEFAEF;--creme:#F7E8A4;--vinho:#7A1220;--cafe:#4B3928;--areia:#EBD9BF;--caramelo:#C98B52}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--off);color:var(--cafe);font:400 16px/1.6 Poppins,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:500;color:var(--vinho);line-height:1.08;letter-spacing:-.01em}
+h1{font-size:clamp(40px,6.4vw,72px)}
+h2{font-size:clamp(32px,4.6vw,50px)}
+em{font-style:italic}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;scroll-margin-top:66px}
+.titulo{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.titulo p{font-size:14px;max-width:320px}
+.listras{background:repeating-linear-gradient(90deg,var(--areia) 0 34px,var(--off) 34px 68px);border-block:1.5px solid var(--vinho)}
+.cartao{background:var(--off);border:1.5px solid var(--vinho);border-radius:24px;box-shadow:7px 7px 0 var(--vinho)}
+.btn{display:inline-block;background:var(--vinho);color:var(--off);border:1.5px solid var(--vinho);border-radius:99px;padding:12px 24px;font-weight:500;font-size:15px;text-decoration:none;text-align:center}
+.btn.alt{background:none;color:inherit;border-color:currentColor}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{list-style:none;border:1px solid var(--vinho);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:500;background:var(--areia)}
+.pill:nth-child(even){background:var(--creme)}
+
+.banner{background:var(--areia);text-align:center;font-size:13px;padding:8px 16px;color:var(--vinho)}
+.banner b{background:var(--vinho);color:var(--off);border-radius:99px;padding:2px 12px;font-size:11px;margin-right:8px;text-transform:uppercase;letter-spacing:.08em}
+nav{position:sticky;top:0;z-index:5;background:var(--off);border-bottom:1px solid #4b392826}
+nav .wrap{display:flex;align-items:center;gap:24px;height:66px}
+nav .logo{margin-right:auto;font:italic 500 22px Fraunces,Georgia,serif;color:var(--vinho);text-decoration:none}
+.links{display:flex;gap:22px}
+.links a{text-decoration:none;font-size:14px;font-weight:500}
+.lang{display:flex;border:1.5px solid var(--vinho);background:none;border-radius:99px;padding:3px;font-size:11px;font-weight:700;color:var(--vinho)}
+.lang span{padding:3px 9px;border-radius:99px}
+html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{background:var(--vinho);color:var(--off)}
+
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;padding-top:48px}
+.hero>div{padding-bottom:56px;align-self:center}
+.hero h1{margin:20px 0}
+.hero .sub{font-weight:500;color:var(--vinho);max-width:460px}
+.hero .desc{font-size:14px;margin:12px 0;max-width:470px}
+.nums{display:flex;flex-wrap:wrap;list-style:none;font-weight:700;font-size:14px;margin-bottom:24px}
+.nums li+li{border-left:1px solid var(--caramelo);margin-left:14px;padding-left:14px}
+.arco{border-radius:999px 999px 0 0;border:1.5px solid var(--vinho);border-bottom:0;box-shadow:10px -4px 0 -1px var(--areia),10px -4px 0 0 var(--vinho);width:min(360px,100%);aspect-ratio:3/4;object-fit:cover;justify-self:center;display:block;background:var(--areia)}
+
+/* faixas em movimento */
+.faixa{overflow:hidden;padding:16px 0;border-block:1.5px solid var(--vinho)}
+.faixa.escura{background:var(--vinho)}
+.faixa.clara{background:var(--areia);border-top:0}
+.trilho{display:flex;width:max-content;animation:rolar 45s linear infinite}
+.volta .trilho{animation-direction:reverse}
+.faixa:hover .trilho{animation-play-state:paused}
+@keyframes rolar{to{transform:translateX(-50%)}}
+.logo-c{flex:none;position:relative;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#fff;margin-right:44px}
+.logo-c img{position:absolute;left:0;top:0;display:block}
+
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding:0 24px}
+.case{text-align:center}
+.moldura{position:relative;transform:rotate(-2.5deg)}
+.case:nth-child(2) .moldura{transform:rotate(2deg) translateY(-14px)}
+.moldura video{width:100%;aspect-ratio:9/16;object-fit:cover;border:1.5px solid var(--vinho);border-radius:22px;box-shadow:8px 8px 0 var(--areia);display:block;background:#000}
+.selo{position:absolute;left:-18px;top:-18px;width:60px;height:60px;border-radius:50%;overflow:hidden;border:2px solid var(--vinho);background:#fff}
+.selo img{position:absolute;left:0;top:0}
+.marca-formato{position:absolute;right:-14px;top:16px;background:var(--off);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;color:var(--vinho);box-shadow:0 4px 14px #0003}
+.case h3{font:500 24px Fraunces,Georgia,serif;color:var(--vinho);margin:22px 0 4px}
+.case p{font-size:13px}
+
+.sobre{padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.sobre p{margin:14px 0}
+.oval{border:1.5px solid var(--vinho);border-radius:999px;padding:12px;background:var(--areia);width:min(290px,100%);justify-self:center}
+.oval img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:999px}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips button{border:1.5px solid var(--vinho);background:none;color:var(--vinho);border-radius:99px;padding:8px 18px;font-size:14px;font-weight:500}
+.chips button[aria-pressed=true]{background:var(--vinho);color:var(--off)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:20px}
+.video{position:relative}
+.video video{width:100%;aspect-ratio:9/16;object-fit:cover;border:1.5px solid var(--vinho);border-radius:18px;background:#000;display:block}
+.video span{position:absolute;right:8px;top:8px;background:var(--areia);border:1px solid var(--vinho);color:var(--vinho);border-radius:99px;padding:2px 10px;font-size:11px;font-weight:700;pointer-events:none}
+.video figcaption{padding-top:8px;font:500 18px Fraunces,Georgia,serif;color:var(--vinho);text-align:center}
+
+.fotos .faixa{background:var(--vinho);border:0;padding:8px 0}
+.fotos .trilho{animation-duration:70s}
+.fotos .trilho img{flex:none;width:200px;height:260px;object-fit:cover;margin-right:12px;border-radius:8px}
+
+.elogios{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.elogios blockquote{padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;font-size:15px}
+.elogios cite{font:italic 500 18px Fraunces,Georgia,serif;color:var(--vinho)}
+
+.kit{background:var(--areia);border-block:1.5px solid var(--vinho)}
+.kit-grade{display:grid;gap:28px}
+.kit-grade>*{min-width:0}
+.kit .cartao{padding:28px}
+.etiqueta{font-size:13px;font-weight:700;color:var(--vinho)}
+.etiqueta::before{content:"✦ ";color:var(--caramelo)}
+.perfil{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.kit h3{font:italic 500 32px Fraunces,Georgia,serif;color:var(--vinho);line-height:1.2}
+.seguidores{text-align:right;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.seguidores strong{display:block;font:500 38px Fraunces,Georgia,serif;color:var(--vinho);letter-spacing:0;line-height:1.1}
+.metricas{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 10px}
+.metricas div{border:1px solid var(--vinho);border-radius:16px;padding:14px;background:var(--creme)}
+.metricas div:nth-child(even){background:var(--areia)}
+.metricas strong{display:block;font:500 28px Fraunces,Georgia,serif;color:var(--vinho);line-height:1.2;white-space:nowrap}
+.metricas span{display:block;font-size:12px;line-height:1.4}
+.fonte{font-size:11px;opacity:.75}
+.destaques-kit{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #7a122033;margin:20px 0 24px;padding-top:22px;align-items:center}
+.rosca{display:flex;align-items:center;gap:18px}
+.rosca i{flex:none;width:108px;height:108px;border-radius:50%;background:conic-gradient(var(--vinho) 0 84.2%,var(--caramelo) 0);-webkit-mask:radial-gradient(circle,#0000 33px,#000 34px);mask:radial-gradient(circle,#0000 33px,#000 34px)}
+.rosca ul{list-style:none;font-size:12px}
+.rosca li b{display:block;font:500 22px Fraunces,Georgia,serif;color:var(--vinho);line-height:1.2}
+.rosca li+li{margin-top:8px}
+.rosca li::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--vinho);margin-right:6px}
+.rosca li+li::before{background:var(--caramelo)}
+.rosca li b{display:inline;margin-right:6px}
+.viral{display:block;text-decoration:none;background:var(--vinho);color:var(--off);border-radius:18px;padding:18px 20px;transform:rotate(1.2deg);box-shadow:6px 6px 0 var(--areia)}
+.viral small{display:block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--creme)}
+.viral strong{display:block;font:500 34px Fraunces,Georgia,serif;line-height:1.25}
+.viral span{font-size:12px}
+.contatos{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+.contatos a{display:flex;align-items:center;gap:12px;text-decoration:none;border:1px solid var(--vinho);border-radius:14px;padding:11px 14px;background:#fff;overflow-wrap:anywhere}
+.contatos i{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--areia);color:var(--vinho);font:italic 700 15px Fraunces,Georgia,serif}
+.contatos b{display:block;font-size:13px;color:var(--vinho)}
+.contatos small{display:block;font-size:12px}
+.publico{border-top:1px solid #7a122033;padding-top:22px;margin-bottom:24px}
+.publico-grade{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;margin-top:14px}
+.publico h4{font:500 22px Fraunces,Georgia,serif;color:var(--vinho);margin-bottom:14px}
+.pizza{display:flex;align-items:center;gap:18px}
+.pizza i{flex:none;width:116px;height:116px;border-radius:50%;-webkit-mask:radial-gradient(circle,#0000 35px,#000 36px);mask:radial-gradient(circle,#0000 35px,#000 36px)}
+.pizza ul{list-style:none;font-size:12px;flex:1;max-width:160px}
+.pizza li{display:flex;align-items:center;gap:7px;padding:2px 0}
+.pizza li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c)}
+.pizza li b{margin-left:auto;color:var(--vinho)}
+.brasil{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.brasil i{flex:none;display:grid;place-items:center;width:78px;height:78px;border-radius:50%;font-style:normal;background:radial-gradient(closest-side,var(--off) 74%,#0000 76%),conic-gradient(var(--vinho) 0 92%,var(--areia) 0)}
+.brasil i b{font:500 22px Fraunces,Georgia,serif;color:var(--vinho)}
+.brasil p{font-size:12px;line-height:1.5}
+.brasil strong{display:block;font:italic 500 22px Fraunces,Georgia,serif;color:var(--vinho)}
+.cidades{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px;counter-reset:c}
+.cidades li{counter-increment:c;border:1px solid var(--vinho);border-radius:12px;padding:7px 10px;background:var(--creme);font-size:11px;line-height:1.35}
+.cidades li:nth-child(2),.cidades li:nth-child(3){background:var(--areia)}
+.cidades span{display:block}
+.cidades span::before{content:counter(c) "º ";color:var(--vinho);font-weight:700}
+.cidades b{font:500 18px Fraunces,Georgia,serif;color:var(--vinho)}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:p}
+.passos li{list-style:none;border-top:2px solid var(--vinho);padding-top:12px;counter-increment:p;font-weight:500}
+.passos li::before{content:"0" counter(p);display:block;color:var(--vinho);font-weight:700}
+details{border-bottom:1px solid #4b39282b;padding:14px 0}
+summary{cursor:pointer;font-weight:500}
+
+.contato{background:var(--vinho);color:var(--off);border-top:10px solid var(--areia)}
+.contato h2{color:var(--off)}
+.contato h2 em{color:var(--creme)}
+.contato .cols{display:grid;grid-template-columns:1fr .75fr 1.1fr;gap:36px;align-items:center}
+.contato .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.contato .acoes .primeiro{background:var(--areia);border-color:var(--areia);color:var(--vinho)}
+.polaroid{background:#fff;padding:12px 12px 8px;transform:rotate(-3deg);box-shadow:0 12px 30px #0005;text-align:center;color:var(--vinho);font:italic 500 17px Fraunces,Georgia,serif;position:relative}
+.polaroid::before{content:"";position:absolute;top:-12px;left:38%;width:70px;height:24px;background:#c98b52aa;transform:rotate(3deg)}
+.polaroid img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;margin-bottom:8px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:24px;color:var(--cafe)}
+.contato .cartao{box-shadow:7px 7px 0 #0004;border-color:var(--areia)}
+label{font-size:12px;font-weight:500;display:grid;gap:4px}
+label.cheio,form .btn,#status{grid-column:1/-1}
+input,textarea{font:inherit;font-size:14px;border:1px solid #4b392840;border-radius:10px;padding:10px;background:#fff;color:var(--cafe);min-width:0}
+footer{padding:26px 20px 96px;text-align:center;font-size:13px;background:var(--vinho);color:var(--areia)}
+.zap{position:fixed;right:18px;bottom:18px;z-index:6;box-shadow:0 6px 18px #0004;border-color:var(--off)}
+:focus-visible{outline:3px solid var(--caramelo);outline-offset:2px}
+
+@media(max-width:860px){
+.links{display:none}
+section{padding:48px 0}
+.hero,.sobre,.contato .cols{grid-template-columns:1fr}
+.hero{gap:0;padding-top:20px}.hero>div{padding:24px 0 32px}.hero .arco{order:-1;width:min(300px,82%);aspect-ratio:4/5;border-bottom:1.5px solid var(--vinho);border-radius:999px 999px 20px 20px}
+.cases{grid-template-columns:1fr;max-width:340px;margin:0 auto;gap:44px}
+.sobre{padding:24px}
+.grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.passos{grid-template-columns:repeat(2,1fr)}
+.kit-grade,.destaques-kit{grid-template-columns:1fr}
+.publico-grade,.contatos{grid-template-columns:1fr;gap:26px}.contatos{gap:10px}
+.metricas{grid-template-columns:repeat(2,1fr)}.metricas strong{font-size:23px}
+.kit .cartao{padding:20px}.seguidores{text-align:left}
+.polaroid{width:min(250px,75%);margin:0 auto}
+.logo-c{width:62px;height:62px;margin-right:22px}
+.fotos .trilho img{width:140px;height:186px}
+}
+@media(max-width:520px){form{grid-template-columns:1fr}form label{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){.trilho{animation:none}.faixa{overflow-x:auto}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner"><b data-en="Open schedule">Agenda aberta</b><span data-en="Booking new brand projects ·">Novos projetos com marcas ·</span> <a href="#contato" data-en="book your spot →">reservar agenda →</a></div>
+<nav><div class="wrap">
+  <a class="logo" href="#capa">Taíza Sigwalt</a>
+  <span class="links">
+    <a href="#sobre" data-en="About">Sobre</a>
+    <a href="#trabalhos" data-en="Portfolio">Portfólio</a>
+    <a href="#feedbacks">Feedbacks</a>
+    <a href="#midia-kit" data-en="Media kit">Mídia kit</a>
+    <a href="#contato" data-en="Contact">Contato</a>
+  </span>
+  <button class="lang" type="button" aria-label="Mudar idioma / switch language"><span>PT</span><span>EN</span></button>
+</div></nav>
+
+<main>
+<header class="wrap hero" id="capa">
+  <div>
+    <ul class="pills"><li class="pill">UGC Creator</li><li class="pill">Influencer</li><li class="pill" data-en="Organic and ads">Orgânico e ads</li></ul>
+    <h1 data-en="Strategic storytelling that connects <em>brands and people.</em>">Storytelling estratégico que conecta <em>marcas e pessoas.</em></h1>
+    <p class="sub" data-en="Videos that build trust and drive conversion.">Vídeos que geram confiança e conversão.</p>
+    <p class="desc" data-en="Authentic content for tech, skincare, hair care, wellness, home, food and experiences, born from real moments of my routine.">Conteúdo autêntico de tech, skincare, cabelo, bem-estar, casa, alimentos e experiências, que nasce de situações reais da minha rotina.</p>
+    <ul class="nums"><li data-en="25+ brands">+25 marcas</li><li data-en="190K views/month">190 mil views/mês</li></ul>
+    <a class="btn" href="#contato" data-en="I want to create with Tai">Quero criar com a Tai</a>
+  </div>
+  <img class="arco" data-foto="capa" alt="Taíza Sigwalt">
+</header>
+
+<div id="marcas" role="region" aria-label="Marcas trabalhadas">
+  <div class="faixa escura"><div class="trilho" data-logos="0"></div></div>
+  <div class="faixa clara volta"><div class="trilho" data-logos="1"></div></div>
+</div>
+
+<section id="destaques"><div class="wrap">
+  <div class="titulo">
+    <h2 data-en="Featured <em>videos</em>">Vídeos <em>em destaque</em></h2>
+    <p data-en="Three formats your brand can order.">Três formatos que a sua marca pode pedir.</p>
+  </div>
+  <div class="cases" id="g-destaques"></div>
+</div></section>
+
+<section id="sobre" class="listras"><div class="wrap">
+  <div class="cartao sobre">
+    <div>
+      <h2 data-en="Hi, brand! <em>I'm Tai.</em>">Oi, marca! <em>Eu sou a Tai.</em></h2>
+      <p data-en="I'm 28 and live in Niterói, Rio de Janeiro. I'm a wife, a mom and hopelessly curious, and I balance my job at a multinational company with creating content.">Tenho 28 anos e moro em Niterói (RJ). Sou esposa, mãe e uma curiosa incorrigível, e concilio minha rotina em uma multinacional com a criação de conteúdo.</p>
+      <p data-en="I create with a focus on:">Crio conteúdo com foco em:</p>
+      <ul class="pills" id="tags"></ul>
+      <p data-en="I like turning products into <b>real stories</b>, with videos that feel like spontaneous recommendations and make people relate.">Gosto de transformar produtos em <b>histórias reais</b>, com vídeos que parecem recomendações espontâneas e geram identificação.</p>
+    </div>
+    <div class="oval"><img data-canva="568f6a61d611c0836a683353dc0419a5.jpg" alt="Taíza em uma aula de culinária" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section id="trabalhos"><div class="wrap">
+  <div class="titulo">
+    <h2 data-en="Work by <em>niche</em>">Trabalhos por <em>nicho</em></h2>
+    <p data-en="Tap a niche to see the videos and their formats.">Toque num nicho para ver os vídeos e o formato de cada um.</p>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="g-nicho"></div>
+</div></section>
+
+<section class="fotos" style="padding-top:0">
+  <div class="wrap titulo">
+    <h2 data-en="UGC <em>photos</em>">Fotos <em>UGC</em></h2>
+    <p data-en="Product and lifestyle photos, besides videos.">Além dos vídeos: fotos de produto e lifestyle.</p>
+  </div>
+  <div class="faixa"><div class="trilho" data-fotos="0"></div></div>
+  <div class="faixa volta"><div class="trilho" data-fotos="1"></div></div>
+</section>
+
+<section id="feedbacks" style="padding-top:0"><div class="wrap">
+  <div class="titulo"><h2 data-en="What brands <em>say</em>">O que as marcas <em>dizem</em></h2></div>
+  <div class="elogios">
+    <blockquote class="cartao"><p>“Que vídeo legal, Taíza!! Amamos!!”</p><cite>NoWay</cite></blockquote>
+    <blockquote class="cartao"><p>“A marca amou demais os conteúdos de vocês e a campanha de Coca-Cola está indo super bem!”</p><cite>Coca-Cola</cite></blockquote>
+  </div>
+</div></section>
+
+<section id="midia-kit" class="kit"><div class="wrap">
+  <div class="titulo">
+    <h2 data-en="Media <em>kit</em>">Mídia <em>kit</em></h2>
+    <p data-en="Besides UGC, I also create as an influencer. These are my profile numbers.">Além do UGC, também crio como influenciadora. Estes são os números do meu perfil.</p>
+  </div>
+  <div class="kit-grade">
+    <div class="cartao">
+      <p class="etiqueta">Instagram</p>
+      <div class="perfil">
+        <h3>@taiza.sigwalt</h3>
+        <p class="seguidores"><span data-en="Followers">Seguidores</span><strong data-en="2,131">2.131</strong></p>
+      </div>
+      <div class="metricas">
+        <div><strong data-en="183.5K">183,5 mil</strong><span data-en="views">visualizações</span></div>
+        <div><strong data-en="108K">108 mil</strong><span data-en="people reached">pessoas alcançadas</span></div>
+        <div><strong data-en="21.2K">21,2 mil</strong><span data-en="interactions">interações</span></div>
+        <div><strong data-en="9.2%">9,2%</strong><span data-en="engagement rate">taxa de engajamento</span></div>
+      </div>
+      <p class="fonte" data-en="Instagram insights · last 30 days · Nov 28, 2026 (audience: same date). Engagement: engaged accounts ÷ people reached.">Insights do Instagram · últimos 30 dias · dados de 28/11/2026 (público na mesma data). Engajamento: contas que interagiram ÷ pessoas alcançadas.</p>
+      <div class="destaques-kit">
+        <div class="rosca">
+          <i aria-hidden="true"></i>
+          <ul>
+            <li><b data-en="84.2%">84,2%</b><span data-en="non-followers">não seguidores</span></li>
+            <li><b data-en="15.8%">15,8%</b><span data-en="followers">seguidores</span></li>
+          </ul>
+        </div>
+        <a class="viral" href="https://www.instagram.com/reel/Dc8YEF3OsI8/" target="_blank" rel="noopener">
+          <small data-en="Most viewed Reel">Reel mais visto</small>
+          <strong data-en="382K views">382 mil views</strong>
+          <span data-en="16.9K likes · 14.5K shares">16,9 mil curtidas · 14,5 mil envios</span>
+        </a>
+      </div>
+      <div class="publico">
+        <p class="etiqueta" data-en="My audience">Meu público</p>
+    <div class="publico-grade">
+      <div>
+        <h4 data-en="Age">Faixa etária</h4>
+        <div class="pizza"><i aria-hidden="true" style="background:conic-gradient(#7A1220 0.0% 55.8%,#C98B52 55.8% 72.4%,#4B3928 72.4% 86.3%,#E3B94F 86.3% 99.5%,#CDB89A 99.5% 100%)"></i><ul><li style="--c:#7A1220"><span data-en="25–34">25–34</span><b data-en="55.8%">55,8%</b></li><li style="--c:#C98B52"><span data-en="35–44">35–44</span><b data-en="16.6%">16,6%</b></li><li style="--c:#4B3928"><span data-en="45+">45 ou mais</span><b data-en="13.9%">13,9%</b></li><li style="--c:#E3B94F"><span data-en="18–24">18–24</span><b data-en="13.2%">13,2%</b></li><li style="--c:#CDB89A"><span data-en="13–17">13–17</span><b data-en="0.4%">0,4%</b></li></ul></div>
+      </div>
+      <div>
+        <h4 data-en="Gender">Gênero</h4>
+        <div class="pizza"><i aria-hidden="true" style="background:conic-gradient(#7A1220 0.0% 77.9%,#C98B52 77.9% 100%)"></i><ul><li style="--c:#7A1220"><span data-en="Women">Mulheres</span><b data-en="77.9%">77,9%</b></li><li style="--c:#C98B52"><span data-en="Men">Homens</span><b data-en="22.1%">22,1%</b></li></ul></div>
+      </div>
+      <div>
+        <h4 data-en="Location">Região</h4>
+        <div class="brasil">
+          <i aria-hidden="true"><b>92%</b></i>
+          <p data-en="of my audience is in <strong>Brazil</strong>">do meu público está no <strong>Brasil</strong></p>
+        </div>
+        <ol class="cidades">
+          <li><span>São Gonçalo</span><b data-en="11.1%">11,1%</b></li>
+          <li><span>Rio de Janeiro</span><b data-en="8.3%">8,3%</b></li>
+          <li><span>São Paulo</span><b data-en="6.6%">6,6%</b></li>
+          <li><span>Niterói</span><b data-en="6.1%">6,1%</b></li>
+        </ol>
+      </div>
+    </div>
+      </div>
+      <a class="btn" href="https://www.instagram.com/taiza.sigwalt/" target="_blank" rel="noopener" data-en="Follow on Instagram →">Seguir no Instagram →</a>
+    </div>
+    <div class="cartao">
+      <p class="etiqueta" data-en="Where to find me">Onde me encontrar</p>
+      <ul class="contatos">
+        <li><a href="https://www.instagram.com/taiza.sigwalt/" target="_blank" rel="noopener"><i>ig</i><span><b>Instagram</b><small>@taiza.sigwalt</small></span></a></li>
+        <li><a href="https://www.tiktok.com/@taizasigwalt" target="_blank" rel="noopener"><i>tk</i><span><b>TikTok</b><small>@taizasigwalt</small></span></a></li>
+        <li><a data-zap target="_blank" rel="noopener"><i>wa</i><span><b>WhatsApp</b><small>(21) 98596-4556</small></span></a></li>
+        <li><a href="mailto:taizasigwaltugc@gmail.com?subject=V%C3%ADdeos%20para%20a%20minha%20marca"><i>@</i><span><b data-en="Email">E-mail</b><small>taizasigwaltugc@gmail.com</small></span></a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="titulo"><h2 data-en="How it <em>works</em>">Como <em>funciona</em></h2></div>
+  <ol class="passos">
+    <li data-en="Briefing">Briefing</li><li data-en="Script approval">Roteiro aprovado</li><li data-en="Filming">Gravação</li><li data-en="Delivery">Entrega</li>
+  </ol>
+  <div style="margin-top:44px">
+    <details><summary data-en="Where can the brand use the videos?">Onde a marca pode usar os vídeos?</summary><p data-en="On the brand's social media, ads, website and online store. The agreed uses are written in the proposal.">Nas redes da marca, em anúncios, no site e na loja on-line. O que vale fica escrito na proposta.</p></details>
+    <details><summary data-en="How long is the usage period?">Por quanto tempo vale o uso?</summary><p data-en="It's set in the proposal and can be extended.">O período de uso entra na proposta. Se precisar de mais tempo, dá pra estender.</p></details>
+    <details><summary data-en="Is exclusivity possible?">Dá pra ter exclusividade?</summary><p data-en="Yes. Exclusivity in your segment is agreed separately.">Dá sim. Exclusividade no seu segmento é combinada à parte.</p></details>
+    <details><summary data-en="How long does it take?">Em quanto tempo fica pronto?</summary><p data-en="The deadline is agreed beforehand and starts when the product arrives.">O prazo é combinado antes de começar e conta a partir da chegada do produto.</p></details>
+  </div>
+</div></section>
+
+<section id="contato" class="contato"><div class="wrap cols">
+  <div>
+    <h2 data-en="Shall we create <em>together?</em>">Vamos criar <em>juntos?</em></h2>
+    <p style="margin-top:14px" data-en="Tell me about your brand and your campaign goal. I reply the same day.">Me conta sobre a sua marca e o objetivo da campanha. Respondo no mesmo dia.</p>
+    <div class="acoes">
+      <a class="btn primeiro" data-zap target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn alt" href="mailto:taizasigwaltugc@gmail.com?subject=V%C3%ADdeos%20para%20a%20minha%20marca" data-en="Email">E-mail</a>
+      <a class="btn alt" href="https://www.instagram.com/taiza.sigwalt/" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn alt" href="https://www.tiktok.com/@taizasigwalt" target="_blank" rel="noopener">TikTok</a>
+    </div>
+  </div>
+  <figure class="polaroid"><img data-foto="sobre" alt="Taíza com caixas recebidas de marcas" loading="lazy"><figcaption data-en="see you here ✦">vem criar comigo ✦</figcaption></figure>
+  <form id="form" method="POST" class="cartao">
+    <label><span data-en="Name">Nome</span><input name="nome" required autocomplete="name"></label>
+    <label><span data-en="Email">E-mail</span><input name="email" type="email" required autocomplete="email"></label>
+    <label class="cheio"><span data-en="Brand">Marca</span><input name="marca" required autocomplete="organization"></label>
+    <label class="cheio"><span data-en="Estimated budget">Orçamento estimado</span><input name="orcamento"></label>
+    <label class="cheio"><span data-en="About the project">Conta sobre o projeto</span><textarea name="mensagem" rows="4" required></textarea></label>
+    <button class="btn" data-en="Send message">Enviar mensagem</button>
+    <p id="status" role="status"></p>
+  </form>
+</div></section>
+</main>
+<footer>© Taíza Sigwalt · UGC Creator &amp; Influencer · Niterói, RJ</footer>
+<a class="btn zap" data-zap target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const DADOS = {
+  whatsapp: "5521985964556",
+  formspree: "",  // colar o endereço https://formspree.io/f/...
+  umami: "",      // colar o ID do site no Umami
+  // Todos os arquivos ficam na pasta midia/.
+  base: "midia/",
+  canva: "midia/",
+  canvaVideo: "midia/",  // arquivos que começam com "c:"
+  fotos: { capa: "aa3ab371-fa00-459f-861f-3179b66747ea.jpg", sobre: "e819d089-888f-45b6-ab4c-91bb466f1a0f.jpg" },
+  // [arquivo, marca, formato pt, formato en, texto pt, texto en]
+  destaques: [
+    ["70bb8213-95a7-4ace-85b8-cd5f1a00ec73.mp4","Méliuz","Anúncio","Ad","Começa numa situação de casa e apresenta o app.","Starts with a moment at home and introduces the app."],
+    ["bb5a0177-184e-45e7-9efa-d08440978fca.mp4","Adcos","Nativo","Native","A experiência do atendimento, contada com naturalidade.","The treatment experience, told naturally."],
+    ["09ebc076-b6e0-43f3-983e-c8d083106acb.mp4","Blow","Review","Review","Meu relato sobre a visita ao salão.","My take on a visit to the salon."]
+  ],
+  // [nicho pt, nicho en, [[arquivo, marca, formato pt, formato en]]]
+  nichos: [
+    ["Skincare","Skincare",[["midia/nivea-nova.mp4","Nivea","Review","Review"],["c:f64b408590cb635b920a8ec7ef57a488","Garnier","Depoimento","Testimonial"],["c:78fb3bb601082b7e2e69c11627c6d313","Rite","Demonstração","Demo"],["c:ee452cf96938a2235e057efd0a5cc867","Nivea","Vlog","Vlog"],["c:f9b222b245c4dd2c0a42f16c741eb43d","Dove","Storytelling","Storytelling"],["c:4f6e8528da895c945916fb58b21c9289","Medicube","Sensorial","Sensory"]]],
+    ["Cabelo","Hair care",[["c:706f35ecfe2895afa3bea1a08a219170","Color Wow","Antes e depois","Before & after"],["c:f22df27222326bfd14d4ac578e5fc312","Seda","Demonstração","Demo"],["c:3f00e21be7f1bbb675db9f3cfaeb9327","Eudora","Rotina","Routine"],["c:d41f6aae470d47058cdfdfdc85bac1d5","Color Wow","Antes e depois","Before & after"],["c:18343fa9deb475a16c15498b8f7b1757","Dove","Storytelling","Storytelling"]]],
+    ["Tech","Tech",[["0667333c-f980-45d5-b99e-f21a1fc8edfa.mp4","Napper","Problema x solução","Problem x solution"],["abc36c58-f5d0-4c80-a9cc-3b5ce57382f1.mp4","17V28","Demonstração","Demo"],["7705b7c9-4c59-45c9-ac6b-80cf98584ad9.mp4","Koin","Anúncio","Ad"],["ba950fb8-0c00-405b-a62b-19187781686f.mp4","Apple","Unboxing","Unboxing"],["c:7fb36f726597a1586050175aa477915c","Apple","Unboxing","Unboxing"]]],
+    ["Bem-estar","Wellness",[["5d71874a-1422-42b1-ae11-c61c450a1781.mp4","NoWay","Depoimento","Testimonial"],["ed31cf6c-8086-457e-8ae3-bf859a398e80.mp4","Turbinei","Vlog","Vlog"],["a0244735-5ad1-4ad4-be5a-8e38ca4e760c.mp4","Pink Urban","GRWM","GRWM"],["midia/queima-diaria.mp4","Queima Diária","Anúncio","Ad"]]],
+    ["Casa","Home",[["800d5f9e-1382-48d2-9f79-ed9250472f13.mp4","Morada Móveis","Problema x solução","Problem x solution"],["c:d5d9fbbd2c1ee0ed6cf6593cbd3f8d05","IVIVI","POV","POV"],["050f73f0-d557-4fcb-a767-9c2f6d72eed9.mp4","IVIVI","Problema x solução","Problem x solution"],["a2d69349-4507-4586-b046-fdeba2b90c46.mp4","CIF","Problema x solução","Problem x solution"]]],
+    ["Experiências","Experiences",[["c:63402f8b03ee25bb8cfab7c703352082","Villa Toscana","Descoberta","Discovery"],["c:f349b80d10d9143759c9556d1ee6f358","Don Cream","Vlog","Vlog"]]],
+    ["Alimentos & bebidas","Food & drinks",[["midia/doncream-black.mp4","Don Cream","Anúncio","Ad"],["c:ff341acfd46f79112d8a12332ceaf222","Coca-Cola","Storytelling","Storytelling"],["c:2f39035442fe3e80844a5f3c9ae7f0b2","Gallo","Storytelling","Storytelling"]]]
+  ],
+  tags: [["tech & apps","tech & apps"],["skincare","skincare"],["cabelo","hair care"],["bem-estar & fit","wellness & fitness"],["casa","home"],["alimentos & bebidas","food & drinks"],["experiências","experiences"],["maternidade","motherhood"]],
+  ugc: ["c88be87145bc2d6c3f4688e904b8ce6b.jpg","761f280ca4d2a2ca3040c876826aad54.jpg","328af6f2b895f1455c7addde53739e91.jpg","849a7cf8e29abbb30aeb76b54591d72c.jpg","d1795823ef89b483aaa9899533368606.jpg","205969f0fe8821bf6d10dc02b2176d1d.jpg","9010272c0405a3cc3e5a3ff6f6dc44bc.jpg","c2d43badd73a42dcb62bc5e7e2d47fcc.jpg","4938246f8573de0fb77456c30b1bf9de.jpg","9e5ee6b3e8c77b486c1cbd2bb630c8d0.jpg","a14399f6aa1c43532029dbeb3fe380cc.jpg","09c519c27888a5435cb013b5f2491762.jpg"]
+};
+
+// Logos: [nome, arquivo no Canva, recorte [largura da imagem, x, y, lado], cor de fundo]
+const G = "f11d4ba5e787e2bb1d857e0d61923cae.png", H = "4d6b06fd8f800e91ed5fa14b48de6499.png";
+const MARCAS = [
+  ["Pantene","535ec01437634ac6787d975fb9a499e3.png"],["Neutrogena","733bad28c6e67a0d5df5183a91e97173.png"],["Braé","97956fd7355dd144f0404bbd974d64b4.png"],["Ela Up","b54db8c2ead928b2747ab315b481764f.png"],
+  ["L'Oréal Paris","aac0ac43eb10ce1a30f4db2b41cee2ba.png",[1182,505,376,240]],["Menela","2b2c27c18ee5f4b1741b250240736040.png",[735,368,691,486]],["Dermage","2607e9af8c3aeaa2bb5620877a058c37.png"],
+  ["Coca-Cola",H,[1135,359,343,200]],["Color Wow",H,[1135,116,523,160]],["Eudora",G,[607,291,293,155]],["Nivea","ec4ed595ae0518ce4473d5a0e1e1a637.png"],["Creamy",G,[607,79,469,128]],
+  ["Adcos","82278abc72035ffb83d364444630811d.png",0,"#fff"],["Queima Diária","7e069bf30a374fab818c23ce92565e10.png"],["Rite","c53c71d6c94d556bf152dbfeee7260d6.jpg"],["Dove",G,[607,494,114,155]],
+  ["Seda",G,[607,502,292,134]],["Gallo",G,[607,290,469,155]],["Don Cream",G,[607,79,114,158]],["Jacques Janine","a751a6b981fce2a91c73c0226fd7c525.png"],["Meu Psiquiatra","dcae57261c65ab0e99fcc8b0ad0a269a.jpg"],
+  ["Vizzela","6e10f380d4fd234b2323594d0d145b3d.png",0,"#fff"],["&Joy",G,[607,299,115,158]],["DenaVita",G,[607,499,473,170]],["Turbinei","83c0a153b48592557ec0bd64c7f05cf4.png",0,"#000"],["Koin",H,[1135,363,523,135]],
+  ["Blow","ea3367f087c0e595d0dd02b01fb7a7d3.png"],["Méliuz","9d3d0219889027ed8d3c744265b8eedc.png"]
+];
+
+// Ajuste de cada logo no círculo: [zoom, deslocamento x %, deslocamento y %, cor de fundo]
+const CINZA = "#f4f2f3";
+const AJUSTE = {
+  "Pantene":[1.1,0,0],"Neutrogena":[1.38,.3,0],"Braé":[1.42,-.5,0],"Ela Up":[1.13,0,1],
+  "L'Oréal Paris":[.9,0,0,"#ebe9ea"],"Menela":[1.15,-.5,-4],"Dermage":[1.05,0,-1.5],"Coca-Cola":[1,0,0,CINZA],
+  "Color Wow":[.96,0,-2.5,CINZA],"Eudora":[.92,0,0,CINZA],"Creamy":[1,0,-2,CINZA],"Adcos":[1.13,0,.5],
+  "Rite":[1.08,0,0],"Dove":[.92,-1,-1,CINZA],"Seda":[1,0,0,CINZA],"Gallo":[.9,-.5,2.5,CINZA],
+  "Don Cream":[.93,0,-6,CINZA],"&Joy":[.9,1.5,0,CINZA],"DenaVita":[.9,-.5,.5,CINZA],"Turbinei":[1.55,1.5,-2],
+  "Koin":[1,0,0,CINZA],"Blow":[1.32,-.5,-.5],"Méliuz":[1.05,-1.5,0]
+};
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const el = (tag, props = {}, ...filhos) => { const n = Object.assign(document.createElement(tag), props); n.append(...filhos); return n; };
+let en = false, nicho = 0;
+
+function logo(nome, classe) {
+  const [, arq, c, fundo] = MARCAS.find(m => m[0] === nome);
+  const box = el("span", { className: classe, title: nome }), img = el("img", { alt: nome, src: DADOS.canva + arq });
+  if (c) { const [w, x, y, l] = c; img.style.cssText = `max-width:none;width:${w/l*100}%;left:${-(x-l/2)/l*100}%;top:${-(y-l/2)/l*100}%`; }
+  else if (fundo) { box.style.background = fundo; img.style.cssText = "width:100%;height:100%;object-fit:contain;padding:8%"; }
+  else img.style.cssText = "width:100%;height:100%;object-fit:cover";
+  const [zoom = 1, dx = 0, dy = 0, cor] = AJUSTE[nome] || [];
+  if (cor) box.style.background = cor;
+  if (nome === "Turbinei") img.style.clipPath = "inset(0 0 29% 0)";  // esconde sobras do arquivo
+  const miolo = el("span", {}, img);
+  miolo.style.cssText = `position:absolute;inset:0;transform:translate(${dx}%,${dy}%) scale(${zoom})`;
+  box.append(miolo); return box;
+}
+// cada trilho recebe a lista duas vezes para o movimento não ter emenda
+const dobrar = (alvo, lista, criar) => [0, 1].forEach(copia => lista.forEach(item => {
+  const n = criar(item); if (copia) n.setAttribute("aria-hidden", "true"); alvo.append(n);
+}));
+$$("[data-logos]").forEach(t => dobrar(t, MARCAS.filter((_, i) => i % 2 == t.dataset.logos), m => logo(m[0], "logo-c")));
+$$("[data-fotos]").forEach(t => dobrar(t, DADOS.ugc.filter((_, i) => i % 2 == t.dataset.fotos), f => el("img", { src: DADOS.canva + f, alt: "Foto UGC", loading: "lazy" })));
+$$("[data-foto]").forEach(i => i.src = DADOS.base + DADOS.fotos[i.dataset.foto]);
+$$("[data-canva]").forEach(i => i.src = DADOS.canva + i.dataset.canva);
+
+function video(arq, nome) {
+  const v = el("video", { src: (arq.startsWith("midia/") ? arq : arq.startsWith("c:") ? DADOS.canvaVideo + arq.slice(2) + ".mp4" : DADOS.base + arq) + "#t=1", controls: true, playsInline: true, preload: "metadata" });
+  v.setAttribute("aria-label", nome);
+  v.addEventListener("play", () => { $$("video").forEach(o => o !== v && o.pause()); window.umami?.track("video", { nome }); });
+  return v;
+}
+const destaques = () => $("#g-destaques").replaceChildren(...DADOS.destaques.map(([arq, nome, f, fen, t, ten]) =>
+  el("article", { className: "case" },
+    el("div", { className: "moldura" }, video(arq, nome), logo(nome, "selo"), el("span", { className: "marca-formato", textContent: en ? fen : f })),
+    el("h3", { textContent: nome }), el("p", { textContent: en ? ten : t }))));
+
+function porNicho() {
+  $("#chips").replaceChildren(...DADOS.nichos.map(([pt, ing], i) => {
+    const b = el("button", { type: "button", textContent: en ? ing : pt, onclick: () => { nicho = i; porNicho(); } });
+    b.setAttribute("aria-pressed", i === nicho); return b;
+  }));
+  $("#g-nicho").replaceChildren(...DADOS.nichos[nicho][2].map(([arq, nome, f, fen]) =>
+    el("figure", { className: "video" }, video(arq, nome), el("span", { textContent: en ? fen : f }), el("figcaption", { textContent: nome }))));
+}
+const tags = () => $("#tags").replaceChildren(...DADOS.tags.map(([pt, ing]) => el("li", { className: "pill", textContent: en ? ing : pt })));
+
+function zap() {
+  const texto = en ? "Hi Taíza! I saw your portfolio and would like to talk about videos for my brand."
+                   : "Oi, Taíza! Vi seu portfólio e quero conversar sobre vídeos pra minha marca.";
+  $$("[data-zap]").forEach(a => a.href = `https://wa.me/${DADOS.whatsapp}?text=${encodeURIComponent(texto)}`);
+}
+$(".lang").onclick = () => {
+  en = !en;
+  $$("[data-en]").forEach(e => { e.dataset.pt ??= e.innerHTML; e.innerHTML = en ? e.dataset.en : e.dataset.pt; });
+  document.documentElement.lang = en ? "en" : "pt-BR";
+  destaques(); porNicho(); tags(); zap();
+};
+
+$("#form").onsubmit = async ev => {
+  ev.preventDefault();
+  const form = ev.target, status = $("#status");
+  if (!DADOS.formspree) { status.textContent = en ? "The form isn't active yet. Please use WhatsApp." : "O formulário ainda não está ativo. Chame no WhatsApp."; return; }
+  try {
+    const r = await fetch(DADOS.formspree, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
+    if (!r.ok) throw 0;
+    form.reset(); status.textContent = en ? "Sent! I'll reply soon." : "Recebido! Já te respondo.";
+  } catch { status.textContent = en ? "Couldn't send. Please use WhatsApp." : "Não consegui enviar. Chame no WhatsApp."; }
+};
+if (DADOS.umami) {
+  const s = el("script", { defer: true, src: "https://cloud.umami.is/script.js" });
+  s.dataset.websiteId = DADOS.umami; document.head.append(s);
+}
+destaques(); porNicho(); tags(); zap();
+</script>
+</body>
+</html>
