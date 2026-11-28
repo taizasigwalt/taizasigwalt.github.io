@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taíza Sigwalt · UGC Creator &amp; Influencer</title>
-<meta name="description" content="Storytelling estratégico que conecta marcas e pessoas. Vídeos UGC de tech, beleza, bem-estar e casa.">
+<meta name="description" content="Taíza Sigwalt, UGC Creator e Influencer. Vídeos UGC de tech, beleza, bem-estar e casa.">
 <!-- Prévia do link no WhatsApp: trocar MEU-LINK pelo endereço do site depois de publicar -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Taíza Sigwalt · UGC Creator &amp; Influencer">
 <meta property="og:description" content="Vídeos UGC de tech, beleza, bem-estar e casa.">
 <meta property="og:url" content="https://taizasigwalt.github.io/portfolio/">
-<meta property="og:image" content="https://taizasigwalt.github.io/midia/aa3ab371-fa00-459f-861f-3179b66747ea.jpg">
+<meta property="og:image" content="https://taizasigwalt.github.io/midia/capa-rosto.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--off:#FEFAEF;--creme:#F7E8A4;--vinho:#7A1220;--cafe:#4B3928;--areia:#EBD9BF;--caramelo:#C98B52}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -50,12 +50,12 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end;padding-top:48px}
 .hero>div{padding-bottom:56px;align-self:center}
-.hero h1{margin:20px 0}
+.hero h1{margin:18px 0;font:800 clamp(44px,7.2vw,86px)/.98 Archivo,Poppins,sans-serif;font-stretch:125%;text-transform:uppercase}
 .hero .sub{font-weight:500;color:var(--vinho);max-width:460px}
 .hero .desc{font-size:14px;margin:12px 0;max-width:470px}
 .nums{display:flex;flex-wrap:wrap;list-style:none;font-weight:700;font-size:14px;margin-bottom:24px}
 .nums li+li{border-left:1px solid var(--caramelo);margin-left:14px;padding-left:14px}
-.arco{border-radius:999px 999px 0 0;border:1.5px solid var(--vinho);border-bottom:0;box-shadow:10px -4px 0 -1px var(--areia),10px -4px 0 0 var(--vinho);width:min(360px,100%);aspect-ratio:3/4;object-fit:cover;justify-self:center;display:block;background:var(--areia)}
+.arco{border-radius:999px 999px 0 0;border:1.5px solid var(--vinho);border-bottom:0;box-shadow:10px -4px 0 -1px var(--areia),10px -4px 0 0 var(--vinho);width:min(400px,100%);aspect-ratio:3/4;object-fit:cover;justify-self:center;display:block;background:var(--areia)}
 
 /* faixas em movimento */
 .faixa{overflow:hidden;padding:16px 0;border-block:1.5px solid var(--vinho)}
@@ -180,6 +180,7 @@ footer{padding:26px 20px 96px;text-align:center;font-size:13px;background:var(--
 :focus-visible{outline:3px solid var(--caramelo);outline-offset:2px}
 
 @media(max-width:860px){
+.hero h1{font-size:clamp(38px,12.5vw,76px)}
 .links{display:none}
 section{padding:48px 0}
 .hero,.sobre,.contato .cols{grid-template-columns:1fr}
@@ -218,7 +219,7 @@ section{padding:48px 0}
 <header class="wrap hero" id="capa">
   <div>
     <ul class="pills"><li class="pill">UGC Creator</li><li class="pill">Influencer</li><li class="pill" data-en="Organic and ads">Orgânico e ads</li></ul>
-    <h1 data-en="Strategic storytelling that connects <em>brands and people.</em>">Storytelling estratégico que conecta <em>marcas e pessoas.</em></h1>
+    <h1>Taíza<br>Sigwalt</h1>
     <p class="sub" data-en="Videos that build trust and drive conversion.">Vídeos que geram confiança e conversão.</p>
     <p class="desc" data-en="Authentic content for tech, skincare, hair care, wellness, home, food and experiences, born from real moments of my routine.">Conteúdo autêntico de tech, skincare, cabelo, bem-estar, casa, alimentos e experiências, que nasce de situações reais da minha rotina.</p>
     <ul class="nums"><li data-en="25+ brands">+25 marcas</li><li data-en="190K views/month">190 mil views/mês</li></ul>
@@ -400,7 +401,7 @@ const DADOS = {
   base: "../midia/",
   canva: "../midia/",
   canvaVideo: "../midia/",  // arquivos que começam com "c:"
-  fotos: { capa: "aa3ab371-fa00-459f-861f-3179b66747ea.jpg", sobre: "e819d089-888f-45b6-ab4c-91bb466f1a0f.jpg" },
+  fotos: { capa: "capa-rosto.jpg", sobre: "e819d089-888f-45b6-ab4c-91bb466f1a0f.jpg" },
   // [arquivo, marca, formato pt, formato en, texto pt, texto en]
   destaques: [
     ["70bb8213-95a7-4ace-85b8-cd5f1a00ec73.mp4","Méliuz","Anúncio","Ad","Começa numa situação de casa e apresenta o app.","Starts with a moment at home and introduces the app."],
