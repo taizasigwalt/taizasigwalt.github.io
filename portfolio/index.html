@@ -90,6 +90,7 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:20px}
 .video{position:relative}
 .video video{width:100%;aspect-ratio:9/16;object-fit:cover;border:1.5px solid var(--vinho);border-radius:18px;background:#000;display:block}
+.video video[src*="bendito-sapato"]{object-fit:contain;background:var(--cafe)}
 .video span{position:absolute;right:8px;top:8px;background:var(--areia);border:1px solid var(--vinho);color:var(--vinho);border-radius:99px;padding:2px 10px;font-size:11px;font-weight:700;pointer-events:none}
 .video figcaption{padding-top:8px;font:500 18px Fraunces,Georgia,serif;color:var(--vinho);text-align:center}
 
@@ -504,9 +505,10 @@ const DADOS = {
     ["Bem-estar","Wellness",[["5d71874a-1422-42b1-ae11-c61c450a1781.mp4","NoWay","Depoimento","Testimonial"],["ed31cf6c-8086-457e-8ae3-bf859a398e80.mp4","Turbinei","Vlog","Vlog"],["a0244735-5ad1-4ad4-be5a-8e38ca4e760c.mp4","Pink Urban","GRWM","GRWM"],["../midia/queima-diaria.mp4","Queima Diária","Anúncio","Ad"]]],
     ["Casa","Home",[["800d5f9e-1382-48d2-9f79-ed9250472f13.mp4","Morada Móveis","Problema x solução","Problem x solution"],["c:d5d9fbbd2c1ee0ed6cf6593cbd3f8d05","IVIVI","POV","POV"],["050f73f0-d557-4fcb-a767-9c2f6d72eed9.mp4","IVIVI","Problema x solução","Problem x solution"],["a2d69349-4507-4586-b046-fdeba2b90c46.mp4","CIF","Problema x solução","Problem x solution"]]],
     ["Experiências","Experiences",[["bb5a0177-184e-45e7-9efa-d08440978fca.mp4","Adcos","Nativo","Native"],["c:63402f8b03ee25bb8cfab7c703352082","Villa Toscana","Descoberta","Discovery"],["c:f349b80d10d9143759c9556d1ee6f358","Don Cream","Vlog","Vlog"]]],
-    ["Alimentos & bebidas","Food & drinks",[["../midia/doncream-black.mp4","Don Cream","Anúncio","Ad"],["c:ff341acfd46f79112d8a12332ceaf222","Coca-Cola","Storytelling","Storytelling"],["c:2f39035442fe3e80844a5f3c9ae7f0b2","Gallo","Storytelling","Storytelling"]]]
+    ["Alimentos & bebidas","Food & drinks",[["../midia/doncream-black.mp4","Don Cream","Anúncio","Ad"],["c:ff341acfd46f79112d8a12332ceaf222","Coca-Cola","Storytelling","Storytelling"],["c:2f39035442fe3e80844a5f3c9ae7f0b2","Gallo","Storytelling","Storytelling"]]],
+    ["Moda e Maquiagem","Fashion & make-up",[["../midia/guava-lip-oil.mp4","Guava","Sensorial","Sensory"],["../midia/bendito-sapato.mp4","Bendito Sapato","GRWM","GRWM"]]]
   ],
-  tags: [["tech & apps","tech & apps"],["skincare","skincare"],["cabelo","hair care"],["bem-estar & fit","wellness & fitness"],["casa","home"],["alimentos & bebidas","food & drinks"],["experiências","experiences"],["maternidade","motherhood"]],
+  tags: [["tech & apps","tech & apps"],["skincare","skincare"],["cabelo","hair care"],["moda e maquiagem","fashion & make-up"],["bem-estar & fit","wellness & fitness"],["casa","home"],["alimentos & bebidas","food & drinks"],["experiências","experiences"],["maternidade","motherhood"]],
   ugc: ["doncream-foto-taiza-3x4.jpg","doncream-foto-produto-3x4.jpg","c88be87145bc2d6c3f4688e904b8ce6b.jpg","761f280ca4d2a2ca3040c876826aad54.jpg","328af6f2b895f1455c7addde53739e91.jpg","849a7cf8e29abbb30aeb76b54591d72c.jpg","d1795823ef89b483aaa9899533368606.jpg","205969f0fe8821bf6d10dc02b2176d1d.jpg","9010272c0405a3cc3e5a3ff6f6dc44bc.jpg","4938246f8573de0fb77456c30b1bf9de.jpg","9e5ee6b3e8c77b486c1cbd2bb630c8d0.jpg","a14399f6aa1c43532029dbeb3fe380cc.jpg"]
 };
 
