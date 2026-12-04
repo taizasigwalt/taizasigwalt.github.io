@@ -1,6 +1,6 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Taíza Sigwalt · Portfólio UGC Tech Canvas</title>
-<meta name="description" content="Vídeos de UGC para apps e tecnologia: reações reais, demonstração na tela e roteiro pensado para converter.">
+<meta name="description" content="UGC videos for apps and tech: real reactions, screen demos and scripts made to convert.">
 <meta property="og:title" content="Taíza Sigwalt · Portfólio UGC Tech Canvas"><meta property="og:image" content="https://taizasigwalt.github.io/midia/tech-airlearn-1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -12,6 +12,7 @@ a{color:inherit}
 nav{position:sticky;top:0;z-index:9;background:#3a0a12ee;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff22}
 nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
 nav .lg{margin-right:auto;font:italic 500 21px Fraunces,serif;text-decoration:none;color:var(--creme)}
+.lang{display:flex;border:1.5px solid var(--creme);background:none;color:var(--creme);border-radius:99px;padding:3px;font:700 11px Poppins,sans-serif;cursor:pointer}.lang span{padding:3px 9px;border-radius:99px}html[lang=en] .lang span:first-child,html[lang=pt-BR] .lang span:last-child{background:var(--creme);color:var(--vinho)}
 nav a:not(.lg){font-size:14px;text-decoration:none;opacity:.85}
 nav .cta{background:var(--creme);color:var(--vinho);border-radius:99px;padding:7px 16px;font-weight:700;opacity:1!important}
 .hero{padding:72px 0 56px;background:radial-gradient(900px 400px at 85% 0,#7A122066,transparent 70%)}
@@ -58,59 +59,65 @@ figcaption b{color:var(--creme);font-weight:700}figcaption em{font-style:normal;
 .rod{padding:22px 0;text-align:center;font-size:13px;color:var(--areia)}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.destaque .tel{margin:10px auto 0;transform:none;max-width:260px}.nums ul,.passos{grid-template-columns:1fr 1fr}nav a:not(.lg):not(.cta){display:none}.btn.o{margin:10px 0 0}}
 </style></head><body>
-<nav><div class="wrap"><a class="lg" href="#">Taíza Sigwalt</a><a href="#videos">Vídeos</a><a href="#metodo">Como eu faço</a><a href="#numeros">Números</a><a class="cta" href="#contato">Contratar</a></div></nav>
+<nav><div class="wrap"><a class="lg" href="#">Taíza Sigwalt</a><a href="#videos" data-en="Videos">Vídeos</a><a href="#metodo" data-en="How I work">Como eu faço</a><a href="#numeros" data-en="Numbers">Números</a><button class="lang" id="lang" type="button" aria-label="Language"><span>EN</span><span>PT</span></button><a class="cta" href="#contato" data-en="Hire me">Contratar</a></div></nav>
 
 <header class="hero"><div class="wrap">
- <div><span class="ey">Portfólio UGC Tech Canvas</span>
+ <div><span class="ey" data-en="UGC Tech Canvas Portfolio">Portfólio UGC Tech Canvas</span>
  <h1>Taíza<br><span>Sigwalt</span></h1>
- <p class="lead">Eu baixo o seu app, uso na hora e mostro o que sinto, sem textão e sem cara de anúncio.</p>
- <ul class="pills"><li>Apps e tecnologia</li><li>Reação real</li><li>Demonstração na tela</li><li>Postagem diária</li></ul>
- <a class="btn" href="#contato">Quero um vídeo para o meu app</a><a class="btn o" href="../portfolio/">Ver portfólio completo</a></div>
+ <p class="lead" data-en="I download your app, use it right away and show what I really feel: no long speeches, no ad vibes.">Eu baixo o seu app, uso na hora e mostro o que sinto, sem textão e sem cara de anúncio.</p>
+ <ul class="pills"><li data-en="Apps &amp;amp; tech">Apps e tecnologia</li><li data-en="Real reactions" data-en="Real reaction">Reação real</li><li data-en="Screen demos">Demonstração na tela</li><li data-en="Daily posting">Postagem diária</li></ul>
+ <a class="btn" href="#contato" data-en="I want a video for my app">Quero um vídeo para o meu app</a><a class="btn o" href="../portfolio/" data-en="See full portfolio">Ver portfólio completo</a></div>
  <div class="destaque"><div class="tel"><video src="../midia/tech-airlearn-1.mp4" poster="../midia/tech-airlearn-1.jpg" preload="none" playsinline controls></video></div></div>
 </div></header>
 
 <div class="nums" id="numeros"><div class="wrap"><ul>
- <li><b>41</b><span>Reels de app publicados</span></li>
- <li><b>~60 mil</b><span>visualizações somadas</span></li>
- <li><b>~1,5 mil</b><span>views por vídeo, em média</span></li>
- <li><b>~3,4 mil</b><span>no vídeo de maior alcance</span></li>
-</ul><p class="fonte" style="text-align:center;color:var(--cafe)">Números aproximados do perfil @learnwithtai (Instagram), conferidos em 04/12/2026.</p></div></div>
+ <li><b>41</b><span data-en="app Reels published">Reels de app publicados</span></li>
+ <li><b data-en="~60K">~60 mil</b><span data-en="total views">visualizações somadas</span></li>
+ <li><b data-en="~1.5K">~1,5 mil</b><span data-en="average views per video">views por vídeo, em média</span></li>
+ <li><b data-en="~3.4K">~3,4 mil</b><span data-en="on the top video">no vídeo de maior alcance</span></li>
+</ul><p class="fonte" style="text-align:center;color:var(--cafe)" data-en="Approximate numbers from the @learnwithtai Instagram profile, checked on Dec 4, 2026.">Números aproximados do perfil @learnwithtai (Instagram), conferidos em 04/12/2026.</p></div></div>
 
 <section id="videos"><div class="wrap">
- <span class="ey">App de idiomas</span><h2>Airlearn: <em>reação de quem está aprendendo</em></h2>
- <p class="sub">Eu converso com a IA do app em idiomas que não falo, mostro a tela e deixo a reação acontecer. Fica engraçado, humano e mostra o produto funcionando.</p>
- <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-1.mp4" poster="../midia/tech-airlearn-1.jpg" preload="none" playsinline controls></video></div><figcaption><b>Romeno</b><em>~3,4 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-2.mp4" poster="../midia/tech-airlearn-2.jpg" preload="none" playsinline controls></video></div><figcaption><b>Sueco</b><em>~2,9 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-3.mp4" poster="../midia/tech-airlearn-3.jpg" preload="none" playsinline controls></video></div><figcaption><b>Romeno</b><em>~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-4.mp4" poster="../midia/tech-airlearn-4.jpg" preload="none" playsinline controls></video></div><figcaption><b>Hindi</b><em>~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-5.mp4" poster="../midia/tech-airlearn-5.jpg" preload="none" playsinline controls></video></div><figcaption><b>Inglês</b><em>~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-6.mp4" poster="../midia/tech-airlearn-6.jpg" preload="none" playsinline controls></video></div><figcaption><b>Indonésio</b><em>~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-7.mp4" poster="../midia/tech-airlearn-7.jpg" preload="none" playsinline controls></video></div><figcaption><b>Hindi</b><em>~2,1 mil views</em></figcaption></figure></div>
+ <span class="ey" data-en="Language app">App de idiomas</span><h2 data-en="Airlearn: &lt;em&gt;the reaction of someone learning&lt;/em&gt;">Airlearn: <em>reação de quem está aprendendo</em></h2>
+ <p class="sub" data-en="I chat with the app&#x27;s AI in languages I don&#x27;t speak, show the screen and let the reaction happen. It&#x27;s funny, human and shows the product actually working.">Eu converso com a IA do app em idiomas que não falo, mostro a tela e deixo a reação acontecer. Fica engraçado, humano e mostra o produto funcionando.</p>
+ <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-1.mp4" poster="../midia/tech-airlearn-1.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Romanian">Romeno</b><em data-en="~3.4K views">~3,4 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-2.mp4" poster="../midia/tech-airlearn-2.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Swedish">Sueco</b><em data-en="~2.9K views">~2,9 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-3.mp4" poster="../midia/tech-airlearn-3.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Romanian">Romeno</b><em data-en="~2.6K views">~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-4.mp4" poster="../midia/tech-airlearn-4.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Hindi">Hindi</b><em data-en="~2.6K views">~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-5.mp4" poster="../midia/tech-airlearn-5.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="English">Inglês</b><em data-en="~2.5K views">~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-6.mp4" poster="../midia/tech-airlearn-6.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Indonesian">Indonésio</b><em data-en="~2.5K views">~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-7.mp4" poster="../midia/tech-airlearn-7.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Hindi">Hindi</b><em data-en="~2.1K views">~2,1 mil views</em></figcaption></figure></div>
 </div></section>
 
 <section class="claro" id="metodo"><div class="wrap">
- <span class="ey" style="color:var(--vinho)">Como eu faço</span><h2>Um vídeo de app que <em>não parece anúncio</em></h2>
- <p class="sub">Todo vídeo segue o mesmo caminho, e o roteiro é aprovado antes de eu gravar.</p>
+ <span class="ey" style="color:var(--vinho)" data-en="How I work">Como eu faço</span><h2 data-en="An app video that &lt;em&gt;doesn&#x27;t feel like an ad&lt;/em&gt;">Um vídeo de app que <em>não parece anúncio</em></h2>
+ <p class="sub" data-en="Every video follows the same path, and the script is approved before I film.">Todo vídeo segue o mesmo caminho, e o roteiro é aprovado antes de eu gravar.</p>
  <ol class="passos">
-  <li><b>Gancho em 1 segundo</b><span>Pergunta ou frase na tela que faz a pessoa parar de rolar.</span></li>
-  <li><b>Produto em uso</b><span>Gravo a tela do app funcionando de verdade, sem montagem.</span></li>
-  <li><b>Reação real</b><span>Minha expressão conta a história melhor que qualquer texto.</span></li>
-  <li><b>Legenda e idioma</b><span>Texto na tela e vídeos em vários idiomas, para sua marca alcançar mais gente.</span></li>
+  <li><b data-en="Hook in 1 second">Gancho em 1 segundo</b><span data-en="A question or on-screen line that makes people stop scrolling.">Pergunta ou frase na tela que faz a pessoa parar de rolar.</span></li>
+  <li><b data-en="Product in use">Produto em uso</b><span data-en="I screen-record the app really working, no staging.">Gravo a tela do app funcionando de verdade, sem montagem.</span></li>
+  <li><b data-en="Real reactions" data-en="Real reaction">Reação real</b><span data-en="My face tells the story better than any copy.">Minha expressão conta a história melhor que qualquer texto.</span></li>
+  <li><b data-en="Captions &amp;amp; language">Legenda e idioma</b><span data-en="On-screen text and videos in several languages, so your brand reaches more people.">Texto na tela e vídeos em vários idiomas, para sua marca alcançar mais gente.</span></li>
  </ol>
 </div></section>
 
 <section><div class="wrap">
- <span class="ey">Tecnologia e IA</span><h2>Vídeos que <em>ensinam a usar</em></h2>
- <p class="sub">No @createwithtaiza eu mostro, passo a passo, como criar vídeos com inteligência artificial. Bom para quem precisa de tutorial com tela gravada e fala direta.</p>
- <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-ia-1.mp4" poster="../midia/tech-ia-1.jpg" preload="none" playsinline controls></video></div><figcaption><b>Renda extra com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-2.mp4" poster="../midia/tech-ia-2.jpg" preload="none" playsinline controls></video></div><figcaption><b>Vídeos com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-3.mp4" poster="../midia/tech-ia-3.jpg" preload="none" playsinline controls></video></div><figcaption><b>Sem aparecer</b></figcaption></figure></div>
+ <span class="ey" data-en="Tech &amp;amp; AI">Tecnologia e IA</span><h2 data-en="Videos that &lt;em&gt;teach how to use it&lt;/em&gt;">Vídeos que <em>ensinam a usar</em></h2>
+ <p class="sub" data-en="On @createwithtaiza I show, step by step, how to create videos with artificial intelligence. Great for tutorials with screen recording and direct-to-camera talk.">No @createwithtaiza eu mostro, passo a passo, como criar vídeos com inteligência artificial. Bom para quem precisa de tutorial com tela gravada e fala direta.</p>
+ <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-ia-1.mp4" poster="../midia/tech-ia-1.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Side income with AI">Renda extra com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-2.mp4" poster="../midia/tech-ia-2.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="AI videos">Vídeos com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-3.mp4" poster="../midia/tech-ia-3.jpg" preload="none" playsinline controls></video></div><figcaption><b data-en="Faceless">Sem aparecer</b></figcaption></figure></div>
 </div></section>
 
 <section class="claro"><div class="wrap">
- <span class="ey" style="color:var(--vinho)">Parcerias</span><h2>Quem já <em>confia</em></h2>
- <div class="marcas"><div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">A</i><div><b style="color:var(--vinho)">Airlearn</b><small style="color:var(--cafe)">Parceira de UGC, com vídeos publicados todos os dias.</small></div></div>
- <div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">P</i><div><b style="color:var(--vinho)">PopMaker</b><small style="color:var(--cafe)">Plataforma de vídeos com IA.</small></div></div></div>
+ <span class="ey" style="color:var(--vinho)" data-en="Partnerships">Parcerias</span><h2 data-en="Who &lt;em&gt;trusts me&lt;/em&gt;">Quem já <em>confia</em></h2>
+ <div class="marcas"><div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">A</i><div><b style="color:var(--vinho)">Airlearn</b><small style="color:var(--cafe)" data-en="UGC partner, with videos posted every day.">Parceira de UGC, com vídeos publicados todos os dias.</small></div></div>
+ <div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">P</i><div><b style="color:var(--vinho)">PopMaker</b><small style="color:var(--cafe)" data-en="AI video platform.">Plataforma de vídeos com IA.</small></div></div></div>
 </div></section>
 
 <section class="fim" id="contato"><div class="wrap">
- <span class="ey">Vamos conversar</span><h2>Seu app em vídeo,<br><em>do roteiro à entrega</em></h2>
- <p class="sub" style="margin-inline:auto">Me conta qual é o app e o objetivo. Respondo com uma proposta.</p>
+ <span class="ey" data-en="Let&#x27;s talk">Vamos conversar</span><h2 data-en="Your app on video,&lt;br&gt;&lt;em&gt;from script to delivery&lt;/em&gt;">Seu app em vídeo,<br><em>do roteiro à entrega</em></h2>
+ <p class="sub" style="margin-inline:auto" data-en="Tell me about the app and the goal. I&#x27;ll reply with a proposal.">Me conta qual é o app e o objetivo. Respondo com uma proposta.</p>
  <div class="cont"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5521985964556?text=Oi%20Tai%2C%20vi%20seu%20portf%C3%B3lio%20UGC%20Tech%20e%20quero%20conversar%20sobre%20um%20v%C3%ADdeo.">WhatsApp</a><a class="btn o" href="mailto:taizasigwaltugc@gmail.com?subject=UGC%20Tech">taizasigwaltugc@gmail.com</a><a class="btn o" target="_blank" rel="noopener" href="https://www.instagram.com/taiza.sigwalt/">@taiza.sigwalt</a></div>
 </div></section>
 <div class="rod">© 2026 Taíza Sigwalt · Niterói, RJ</div>
+<script>
+(function(){var els=[].slice.call(document.querySelectorAll('[data-en]'));els.forEach(function(e){e.setAttribute('data-pt',e.innerHTML)});
+function set(l){document.documentElement.lang=l==='en'?'en':'pt-BR';els.forEach(function(e){e.innerHTML=l==='en'?e.getAttribute('data-en'):e.getAttribute('data-pt')});try{localStorage.setItem('lang',l)}catch(x){}}
+var l='en';try{l=localStorage.getItem('lang')||'en'}catch(x){}
+set(l);document.getElementById('lang').addEventListener('click',function(){set(document.documentElement.lang==='en'?'pt':'en')});})();
+</script>
 <script>
 document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
 </script>
