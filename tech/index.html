@@ -1,0 +1,117 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taíza Sigwalt · Portfólio UGC Tech Canvas</title>
+<meta name="description" content="Vídeos de UGC para apps e tecnologia: reações reais, demonstração na tela e roteiro pensado para converter.">
+<meta property="og:title" content="Taíza Sigwalt · Portfólio UGC Tech Canvas"><meta property="og:image" content="https://taizasigwalt.github.io/midia/tech-airlearn-1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--off:#FEFAEF;--creme:#F7E8A4;--vinho:#7A1220;--cafe:#4B3928;--areia:#EBD9BF;--caramelo:#C98B52;--noite:#3a0a12}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--noite);color:var(--off);font:400 16px/1.6 Poppins,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin:auto}
+nav{position:sticky;top:0;z-index:9;background:#3a0a12ee;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff22}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+nav .lg{margin-right:auto;font:italic 500 21px Fraunces,serif;text-decoration:none;color:var(--creme)}
+nav a:not(.lg){font-size:14px;text-decoration:none;opacity:.85}
+nav .cta{background:var(--creme);color:var(--vinho);border-radius:99px;padding:7px 16px;font-weight:700;opacity:1!important}
+.hero{padding:72px 0 56px;background:radial-gradient(900px 400px at 85% 0,#7A122066,transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.ey{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--creme)}
+h1{font:800 clamp(52px,9vw,108px)/.92 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;margin:14px 0 20px}
+h1 span{color:var(--creme)}
+.lead{font:italic 500 clamp(20px,2.6vw,28px)/1.25 Fraunces,serif;color:var(--areia);max-width:30ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px;list-style:none}
+.pills li{border:1px solid var(--caramelo);border-radius:99px;padding:5px 14px;font-size:13px;color:var(--creme)}
+.btn{display:inline-block;background:var(--creme);color:var(--vinho);border-radius:99px;padding:13px 26px;font-weight:700;text-decoration:none}
+.btn.o{background:none;color:var(--off);border:1.5px solid var(--off);margin-left:8px}
+.destaque .tel{max-width:300px;margin-left:auto;transform:rotate(3deg)}
+.tel{background:#000;border:3px solid var(--creme);border-radius:30px;padding:8px;box-shadow:10px 10px 0 var(--vinho)}
+.foto img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%;border-radius:22px}
+.tel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#000}
+.nums{background:var(--creme);color:var(--vinho);padding:30px 0}
+.nums ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.nums b{display:block;font:500 clamp(30px,5vw,50px)/1 Fraunces,serif}
+.nums span{font-size:13px;color:var(--cafe)}
+section{padding:72px 0}
+h2{font:500 clamp(30px,5vw,48px)/1.05 Fraunces,serif;color:var(--creme);margin:8px 0 10px}
+h2 em{color:var(--off)}
+.sub{color:var(--areia);max-width:56ch;margin-bottom:34px}
+.tira{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 26px}
+.tira::-webkit-scrollbar{height:6px}.tira::-webkit-scrollbar-thumb{background:var(--caramelo);border-radius:9px}
+.vid{flex:none;width:236px;scroll-snap-align:start}
+figcaption{margin-top:14px;display:flex;justify-content:space-between;gap:8px;font-size:14px}
+figcaption b{color:var(--creme);font-weight:700}figcaption em{font-style:normal;opacity:.8;font-size:13px}
+.claro{background:var(--off);color:var(--cafe)}
+.claro h2{color:var(--vinho)}.claro h2 em{color:var(--cafe)}.claro .sub{color:var(--cafe)}
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;counter-reset:p}
+.passos li{counter-increment:p;border:1.5px solid var(--vinho);border-radius:22px;padding:22px;background:var(--areia);box-shadow:6px 6px 0 var(--vinho)}
+.passos li:before{content:"0" counter(p);display:block;font:500 30px Fraunces,serif;color:var(--vinho)}
+.passos b{display:block;color:var(--vinho);margin:4px 0}.passos span{font-size:14px;line-height:1.45;display:block}
+.fonte{font-size:12px;opacity:.75;margin-top:18px}
+.marca{display:flex;align-items:center;gap:16px;border:1px solid #ffffff33;border-radius:22px;padding:20px 24px;max-width:560px}
+.marca i{flex:none;width:58px;height:58px;border-radius:50%;background:var(--creme);color:var(--vinho);display:grid;place-items:center;font:italic 500 26px Fraunces,serif}
+.marca small{display:block;color:var(--areia);font-size:13px}
+.marcas{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}.marcas .marca{flex:1 1 300px}
+.fim{text-align:center;background:var(--vinho)}
+.fim h2{color:var(--off)}
+.cont{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.rod{padding:22px 0;text-align:center;font-size:13px;color:var(--areia)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.destaque .tel{margin:10px auto 0;transform:none;max-width:260px}.nums ul,.passos{grid-template-columns:1fr 1fr}nav a:not(.lg):not(.cta){display:none}.btn.o{margin:10px 0 0}}
+</style></head><body>
+<nav><div class="wrap"><a class="lg" href="#">Taíza Sigwalt</a><a href="#videos">Vídeos</a><a href="#metodo">Como eu faço</a><a href="#numeros">Números</a><a class="cta" href="#contato">Contratar</a></div></nav>
+
+<header class="hero"><div class="wrap">
+ <div><span class="ey">Portfólio UGC Tech Canvas</span>
+ <h1>Taíza<br><span>Sigwalt</span></h1>
+ <p class="lead">Eu baixo o seu app, uso na hora e mostro o que sinto, sem textão e sem cara de anúncio.</p>
+ <ul class="pills"><li>Apps e tecnologia</li><li>Reação real</li><li>Demonstração na tela</li><li>Postagem diária</li></ul>
+ <a class="btn" href="#contato">Quero um vídeo para o meu app</a><a class="btn o" href="../portfolio/">Ver portfólio completo</a></div>
+ <div class="destaque"><div class="tel"><video src="../midia/tech-airlearn-1.mp4" poster="../midia/tech-airlearn-1.jpg" preload="none" playsinline controls></video></div></div>
+</div></header>
+
+<div class="nums" id="numeros"><div class="wrap"><ul>
+ <li><b>41</b><span>Reels de app publicados</span></li>
+ <li><b>~60 mil</b><span>visualizações somadas</span></li>
+ <li><b>~1,5 mil</b><span>views por vídeo, em média</span></li>
+ <li><b>~3,4 mil</b><span>no vídeo de maior alcance</span></li>
+</ul><p class="fonte" style="text-align:center;color:var(--cafe)">Números aproximados do perfil @learnwithtai (Instagram), conferidos em 04/12/2026.</p></div></div>
+
+<section id="videos"><div class="wrap">
+ <span class="ey">App de idiomas</span><h2>Airlearn: <em>reação de quem está aprendendo</em></h2>
+ <p class="sub">Eu converso com a IA do app em idiomas que não falo, mostro a tela e deixo a reação acontecer. Fica engraçado, humano e mostra o produto funcionando.</p>
+ <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-1.mp4" poster="../midia/tech-airlearn-1.jpg" preload="none" playsinline controls></video></div><figcaption><b>Romeno</b><em>~3,4 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-2.mp4" poster="../midia/tech-airlearn-2.jpg" preload="none" playsinline controls></video></div><figcaption><b>Sueco</b><em>~2,9 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-3.mp4" poster="../midia/tech-airlearn-3.jpg" preload="none" playsinline controls></video></div><figcaption><b>Romeno</b><em>~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-4.mp4" poster="../midia/tech-airlearn-4.jpg" preload="none" playsinline controls></video></div><figcaption><b>Hindi</b><em>~2,6 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-5.mp4" poster="../midia/tech-airlearn-5.jpg" preload="none" playsinline controls></video></div><figcaption><b>Inglês</b><em>~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-6.mp4" poster="../midia/tech-airlearn-6.jpg" preload="none" playsinline controls></video></div><figcaption><b>Indonésio</b><em>~2,5 mil views</em></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-airlearn-7.mp4" poster="../midia/tech-airlearn-7.jpg" preload="none" playsinline controls></video></div><figcaption><b>Hindi</b><em>~2,1 mil views</em></figcaption></figure></div>
+</div></section>
+
+<section class="claro" id="metodo"><div class="wrap">
+ <span class="ey" style="color:var(--vinho)">Como eu faço</span><h2>Um vídeo de app que <em>não parece anúncio</em></h2>
+ <p class="sub">Todo vídeo segue o mesmo caminho, e o roteiro é aprovado antes de eu gravar.</p>
+ <ol class="passos">
+  <li><b>Gancho em 1 segundo</b><span>Pergunta ou frase na tela que faz a pessoa parar de rolar.</span></li>
+  <li><b>Produto em uso</b><span>Gravo a tela do app funcionando de verdade, sem montagem.</span></li>
+  <li><b>Reação real</b><span>Minha expressão conta a história melhor que qualquer texto.</span></li>
+  <li><b>Legenda e idioma</b><span>Texto na tela e vídeos em vários idiomas, para sua marca alcançar mais gente.</span></li>
+ </ol>
+</div></section>
+
+<section><div class="wrap">
+ <span class="ey">Tecnologia e IA</span><h2>Vídeos que <em>ensinam a usar</em></h2>
+ <p class="sub">No @createwithtaiza eu mostro, passo a passo, como criar vídeos com inteligência artificial. Bom para quem precisa de tutorial com tela gravada e fala direta.</p>
+ <div class="tira"><figure class="vid"><div class="tel"><video src="../midia/tech-ia-1.mp4" poster="../midia/tech-ia-1.jpg" preload="none" playsinline controls></video></div><figcaption><b>Renda extra com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-2.mp4" poster="../midia/tech-ia-2.jpg" preload="none" playsinline controls></video></div><figcaption><b>Vídeos com IA</b></figcaption></figure><figure class="vid"><div class="tel"><video src="../midia/tech-ia-3.mp4" poster="../midia/tech-ia-3.jpg" preload="none" playsinline controls></video></div><figcaption><b>Sem aparecer</b></figcaption></figure></div>
+</div></section>
+
+<section class="claro"><div class="wrap">
+ <span class="ey" style="color:var(--vinho)">Parcerias</span><h2>Quem já <em>confia</em></h2>
+ <div class="marcas"><div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">A</i><div><b style="color:var(--vinho)">Airlearn</b><small style="color:var(--cafe)">Parceira de UGC, com vídeos publicados todos os dias.</small></div></div>
+ <div class="marca" style="border-color:var(--vinho)"><i style="background:var(--vinho);color:var(--off)">P</i><div><b style="color:var(--vinho)">PopMaker</b><small style="color:var(--cafe)">Plataforma de vídeos com IA.</small></div></div></div>
+</div></section>
+
+<section class="fim" id="contato"><div class="wrap">
+ <span class="ey">Vamos conversar</span><h2>Seu app em vídeo,<br><em>do roteiro à entrega</em></h2>
+ <p class="sub" style="margin-inline:auto">Me conta qual é o app e o objetivo. Respondo com uma proposta.</p>
+ <div class="cont"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/5521985964556?text=Oi%20Tai%2C%20vi%20seu%20portf%C3%B3lio%20UGC%20Tech%20e%20quero%20conversar%20sobre%20um%20v%C3%ADdeo.">WhatsApp</a><a class="btn o" href="mailto:taizasigwaltugc@gmail.com?subject=UGC%20Tech">taizasigwaltugc@gmail.com</a><a class="btn o" target="_blank" rel="noopener" href="https://www.instagram.com/taiza.sigwalt/">@taiza.sigwalt</a></div>
+</div></section>
+<div class="rod">© 2026 Taíza Sigwalt · Niterói, RJ</div>
+<script>
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+</script>
+</body></html>
