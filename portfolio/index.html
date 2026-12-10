@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--off:#FEFAEF;--creme:#F7E8A4;--vinho:#7A1220;--cafe:#4B3928;--areia:#EBD9BF;--caramelo:#C98B52}
+:root{--ouro:#B8955A;--ouro-claro:#E3CB97;--off:#FEFAEF;--creme:#F7E8A4;--vinho:#7A1220;--cafe:#4B3928;--areia:#EBD9BF;--caramelo:#C98B52}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--off);color:var(--cafe);font:400 16px/1.6 Poppins,system-ui,sans-serif;overflow-x:hidden}
@@ -37,8 +37,9 @@ section{padding:72px 0;scroll-margin-top:66px}
 .pill{list-style:none;border:1px solid var(--vinho);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:500;background:var(--areia)}
 .pill:nth-child(even){background:var(--creme)}
 
-.banner{background:var(--areia);text-align:center;font-size:13px;padding:8px 16px;color:var(--vinho)}
-.banner b{background:var(--vinho);color:var(--off);border-radius:99px;padding:2px 12px;font-size:11px;margin-right:8px;text-transform:uppercase;letter-spacing:.08em}
+.banner{background:var(--vinho);text-align:center;font-size:13px;padding:9px 16px;color:var(--off);border-bottom:1px solid var(--ouro)}
+.banner a{color:var(--ouro-claro)}
+.banner b{background:none;color:var(--ouro-claro);border:1px solid var(--ouro);border-radius:99px;padding:2px 12px;font-size:11px;margin-right:8px;text-transform:uppercase;letter-spacing:.08em}
 nav{position:sticky;top:0;z-index:5;background:var(--off);border-bottom:1px solid #4b392826}
 nav .wrap{display:flex;align-items:center;gap:24px;height:66px}
 nav .logo{margin-right:auto;font:italic 500 22px Fraunces,Georgia,serif;color:var(--vinho);text-decoration:none}
@@ -235,12 +236,43 @@ section{padding:48px 0}
 }
 @media(max-width:520px){form{grid-template-columns:1fr}form label{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){.trilho{animation:none}.faixa{overflow-x:auto}html{scroll-behavior:auto}}
+
+/* toque de Natal: dourado champanhe, discreto */
+nav .logo .estrela{color:var(--ouro);font-size:13px;margin-left:6px;vertical-align:super}
+.brilhos{position:absolute;inset:0;z-index:1;pointer-events:none}
+.brilhos i{position:absolute;font-style:normal;color:var(--ouro-claro);opacity:.15;text-shadow:0 0 10px #e3cb9799;animation:cintila var(--t) ease-in-out var(--d) infinite}
+@keyframes cintila{0%,100%{opacity:.12;transform:scale(.8)}50%{opacity:.85;transform:scale(1.15)}}
+.capa h1{text-shadow:0 2px 24px #0006,0 0 1px var(--ouro-claro)}
+.capa .btn{background:var(--off);color:var(--vinho);border-color:var(--ouro)}
+.faixa.escura{border-block:1.5px solid var(--ouro)}
+.contato{border-top:10px solid var(--ouro);background:radial-gradient(circle at 20% 20%,#e3cb9714 0 2px,transparent 3px) 0 0/46px 46px,radial-gradient(circle at 70% 60%,#e3cb970f 0 1.5px,transparent 2.5px) 0 0/62px 62px,var(--vinho)}
+.festas{color:var(--ouro-claro);font:italic 500 18px Fraunces,Georgia,serif;letter-spacing:.04em;margin-bottom:8px}
+.polaroid::before{background:#b8955acc}
+.polaroid figcaption,.polaroid{color:var(--vinho)}
+.titulo h2::after{content:" ✦";font-size:.42em;color:var(--ouro);vertical-align:super;font-style:normal}
+.contato h2::after{content:none}
+@media(prefers-reduced-motion:reduce){.brilhos i{animation:none;opacity:.5}}
+
+/* pisca-pisca e neve */
+.pisca{position:absolute;left:0;right:0;top:0;height:44px;z-index:3;pointer-events:none;display:flex;justify-content:space-around;overflow:hidden;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='54' height='40'%3E%3Cpath d='M0 3 Q27 26 54 3' stroke='%23b8955a' stroke-width='1.2' fill='none'/%3E%3C/svg%3E") repeat-x 0 0/54px 40px}
+.pisca i{flex:none;width:54px;position:relative}
+.pisca i::before{content:"";position:absolute;left:23px;top:12px;width:8px;height:5px;background:#8a6a3a;border-radius:1px}
+.pisca i::after{content:"";position:absolute;left:20px;top:16px;width:14px;height:19px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 10px 3px var(--c),0 0 22px 6px color-mix(in srgb,var(--c) 45%,transparent);animation:pisca 2.4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes pisca{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.35;filter:brightness(.7);box-shadow:none}}
+.neve{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.neve b{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:var(--o);filter:blur(.4px);animation:cai var(--t) linear var(--d) infinite}
+@keyframes cai{0%{transform:translate(0,-10px)}50%{transform:translate(var(--x),55vh)}100%{transform:translate(0,110vh)}}
+.contato{position:relative;overflow:hidden}
+.contato .wrap{position:relative;z-index:1}
+.contato .pisca{top:-10px}
+@media(prefers-reduced-motion:reduce){.pisca i::after{animation:none}.neve{display:none}}
 </style>
 </head>
 <body>
-<div class="banner"><b data-en="Open schedule">Agenda aberta</b><span data-en="Booking new brand projects ·">Novos projetos com marcas ·</span> <a href="#contato" data-en="book your spot →">reservar agenda →</a></div>
+<div class="banner"><b data-en="✦ Happy holidays">✦ Boas festas</b><span data-en="Booking for 2027 ·">Agenda aberta para 2027 ·</span> <a href="#contato" data-en="book your spot →">reservar agenda →</a></div>
 <nav><div class="wrap">
-  <a class="logo" href="#capa">Taíza Sigwalt</a>
+  <a class="logo" href="#capa">Taíza Sigwalt<span class="estrela" aria-hidden="true">✦</span></a>
   <span class="links">
     <a href="#sobre" data-en="About">Sobre</a>
     <a href="#trabalhos" data-en="Portfolio">Portfólio</a>
@@ -257,6 +289,7 @@ section{padding:48px 0}
     <img data-foto="capa" alt="Taíza Sigwalt">
     <img class="borrado" data-foto="capa" alt="" aria-hidden="true">
   </div>
+  <div class="brilhos" aria-hidden="true"><i style="left:6%;top:14%;--t:4s;--d:0s;font-size:14px">✦</i><i style="left:18%;top:78%;--t:5s;--d:1.2s;font-size:10px">✦</i><i style="left:31%;top:9%;--t:4.5s;--d:2.1s;font-size:9px">✦</i><i style="left:44%;top:66%;--t:6s;--d:0.6s;font-size:12px">✦</i><i style="left:52%;top:18%;--t:5s;--d:3s;font-size:8px">✦</i><i style="left:63%;top:84%;--t:4.2s;--d:1.8s;font-size:11px">✦</i><i style="left:71%;top:8%;--t:5.5s;--d:0.3s;font-size:13px">✦</i><i style="left:82%;top:44%;--t:4.8s;--d:2.6s;font-size:9px">✦</i><i style="left:91%;top:72%;--t:5.2s;--d:1.1s;font-size:12px">✦</i><i style="left:96%;top:22%;--t:4.4s;--d:3.4s;font-size:8px">✦</i></div>
   <div class="capa-texto">
     <ul class="pills"><li class="pill">UGC Creator</li><li class="pill">Influencer</li><li class="pill" data-en="Organic and ads">Orgânico e ads</li></ul>
     <h1>Taíza<br>Sigwalt</h1>
@@ -469,6 +502,7 @@ section{padding:48px 0}
 
 <section id="contato" class="contato"><div class="wrap cols">
   <div>
+    <p class="festas" data-en="✦ Happy holidays ✦">✦ Boas festas ✦</p>
     <h2 data-en="Shall we create <em>together?</em>">Vamos criar <em>juntos?</em></h2>
     <p style="margin-top:14px" data-en="Tell me about your brand and your campaign goal. I reply the same day.">Me conta sobre a sua marca e o objetivo da campanha. Respondo no mesmo dia.</p>
     <div class="acoes">
@@ -485,7 +519,7 @@ section{padding:48px 0}
     <label class="cheio"><span data-en="Brand">Marca</span><input name="marca" required autocomplete="organization"></label>
     <label class="cheio"><span data-en="Estimated budget">Orçamento estimado</span><input name="orcamento"></label>
     <label class="cheio"><span data-en="About the project">Conta sobre o projeto</span><textarea name="mensagem" rows="4" required></textarea></label>
-    <button class="btn" data-en="Send message">Enviar mensagem</button>
+    <button class="btn" data-en="Send via WhatsApp">Enviar pelo WhatsApp</button>
     <p id="status" role="status"></p>
   </form>
 </div></section>
@@ -574,7 +608,8 @@ $$("[data-foto]").forEach(i => i.src = DADOS.base + DADOS.fotos[i.dataset.foto])
 $$("[data-canva]").forEach(i => i.src = DADOS.canva + i.dataset.canva);
 
 function video(arq, nome) {
-  const v = el("video", { src: (arq.startsWith("../midia/") ? arq : arq.startsWith("c:") ? DADOS.canvaVideo + arq.slice(2) + ".mp4" : DADOS.base + arq) + "#t=1", controls: true, playsInline: true, preload: "metadata" });
+  const src = arq.startsWith("../midia/") ? arq : arq.startsWith("c:") ? DADOS.canvaVideo + arq.slice(2) + ".mp4" : DADOS.base + arq;
+  const v = el("video", { src, poster: src.replace(/([^/]+)\.mp4$/, "poster/$1.jpg"), controls: true, playsInline: true, preload: "none" });
   v.setAttribute("aria-label", nome);
   v.addEventListener("play", () => { $$("video").forEach(o => o !== v && o.pause()); window.umami?.track("video", { nome }); });
   return v;
@@ -609,7 +644,13 @@ $(".lang").onclick = () => {
 $("#form").onsubmit = async ev => {
   ev.preventDefault();
   const form = ev.target, status = $("#status");
-  if (!DADOS.formspree) { status.textContent = en ? "The form isn't active yet. Please use WhatsApp." : "O formulário ainda não está ativo. Chame no WhatsApp."; return; }
+  if (!DADOS.formspree) {
+    const d = Object.fromEntries(new FormData(form));
+    const t = en ? `Hi Taíza! I'm ${d.nome} from ${d.marca} (${d.email}).${d.orcamento ? " Budget: " + d.orcamento + "." : ""}\n\n${d.mensagem}`
+                 : `Oi, Taíza! Sou ${d.nome}, da ${d.marca} (${d.email}).${d.orcamento ? " Orçamento: " + d.orcamento + "." : ""}\n\n${d.mensagem}`;
+    window.open(`https://wa.me/${DADOS.whatsapp}?text=${encodeURIComponent(t)}`, "_blank", "noopener");
+    status.textContent = en ? "Opening WhatsApp with your message…" : "Abrindo o WhatsApp com a sua mensagem…"; return;
+  }
   try {
     const r = await fetch(DADOS.formspree, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
     if (!r.ok) throw 0;
@@ -621,6 +662,17 @@ if (DADOS.umami) {
   s.dataset.websiteId = DADOS.umami; document.head.append(s);
 }
 destaques(); porNicho(); tags(); zap();
+
+// pisca-pisca e neve de Natal
+(function(){
+  const cores=["#FFE9A8","#E3CB97","#FFF6DC","#C2414F","#FFE9A8","#B8955A"];
+  function pisca(alvo){const d=document.createElement("div");d.className="pisca";d.setAttribute("aria-hidden","true");
+    const n=Math.ceil(Math.max(innerWidth,1400)/54);for(let i=0;i<n;i++){const b=document.createElement("i");b.style.setProperty("--c",cores[i%cores.length]);b.style.setProperty("--d",(i%3)*0.8+"s");d.append(b);}alvo.prepend(d);}
+  function neve(alvo,qtd){const d=document.createElement("div");d.className="neve";d.setAttribute("aria-hidden","true");
+    for(let i=0;i<qtd;i++){const f=document.createElement("b");const t=2+Math.random()*4;f.style.cssText=`left:${Math.random()*100}%;width:${t}px;height:${t}px;--o:${(.35+Math.random()*.5).toFixed(2)};--t:${(9+Math.random()*10).toFixed(1)}s;--d:${(-Math.random()*18).toFixed(1)}s;--x:${(Math.random()*40-20).toFixed(0)}px`;d.append(f);}alvo.prepend(d);}
+  const capa=document.querySelector(".capa"), cont=document.querySelector("#contato");
+  pisca(capa); neve(capa,45); pisca(cont); neve(cont,30);
+})();
 </script>
 </body>
 </html>
