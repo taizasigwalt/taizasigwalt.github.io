@@ -308,7 +308,7 @@ nav .logo .estrela{color:var(--ouro);font-size:13px;margin-left:6px;vertical-ali
 <section id="destaques"><div class="wrap">
   <div class="titulo">
     <h2 data-en="Featured <em>videos</em>">Vídeos <em>em destaque</em></h2>
-    <p data-en="Three formats your brand can order.">Três formatos que a sua marca pode pedir.</p>
+    <p data-en="Formats your brand can order.">Formatos que a sua marca pode pedir.</p>
   </div>
   <div class="cases" id="g-destaques"></div>
 </div></section>
@@ -620,7 +620,7 @@ function video(arq, nome) {
 const destaques = () => $("#g-destaques").replaceChildren(...DADOS.destaques.map(([arq, nome, f, fen, t, ten]) =>
   el("article", { className: "case" },
     el("div", { className: "moldura" }, video(arq, nome), logo(nome, "selo"), el("span", { className: "marca-formato", textContent: en ? fen : f })),
-    el("h3", { textContent: nome }), el("p", { textContent: en ? ten : t }))));
+    el("h3", { textContent: nome }))));
 
 function porNicho() {
   $("#chips").replaceChildren(...DADOS.nichos.map(([pt, ing], i) => {
