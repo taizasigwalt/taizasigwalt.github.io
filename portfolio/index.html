@@ -73,7 +73,8 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 .logo-c{flex:none;position:relative;width:76px;height:76px;border-radius:50%;overflow:hidden;background:#fff;margin-right:44px}
 .logo-c img{display:block;width:100%;height:100%}
 
-.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;padding:0 24px}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;padding:0 24px}
+.case:nth-child(4) .moldura{transform:rotate(2deg) translateY(-14px)}
 .case{text-align:center}
 .moldura{position:relative;transform:rotate(-2.5deg)}
 .case:nth-child(2) .moldura{transform:rotate(2deg) translateY(-14px)}
@@ -81,7 +82,7 @@ html[lang=pt-BR] .lang span:first-child,html[lang=en] .lang span:last-child{back
 .selo{position:absolute;left:-18px;top:-18px;width:60px;height:60px;border-radius:50%;overflow:hidden;border:2px solid var(--vinho);background:#fff}
 .selo img{display:block;width:100%;height:100%}
 .marca-formato{position:absolute;right:-14px;top:16px;background:var(--off);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:700;color:var(--vinho);box-shadow:0 4px 14px #0003}
-.case h3{font:500 24px Fraunces,Georgia,serif;color:var(--vinho);margin:22px 0 4px}
+.case h3{font:500 22px Fraunces,Georgia,serif;color:var(--vinho);margin:22px 0 4px}
 .case p{font-size:13px}
 
 .sobre{padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
@@ -540,6 +541,7 @@ const DADOS = {
   // [arquivo, marca, formato pt, formato en, texto pt, texto en]
   destaques: [
     ["../midia/dove-serum-cicapantenol.mp4","Dove","Problema x solução","Problem x solution","Parto de um incômodo real e mostro o produto resolvendo.","I start from a real pain point and show the product solving it."],
+    ["../midia/queima-diaria.mp4","Queima Diária","Anúncio","Ad","Gancho da fatura do cartão que vira cuidado com você.","A credit-card-bill hook that turns into self-care."],
     ["09ebc076-b6e0-43f3-983e-c8d083106acb.mp4","Blow","Review","Review","Meu relato sobre a visita ao salão.","My take on a visit to the salon."],
     ["70bb8213-95a7-4ace-85b8-cd5f1a00ec73.mp4","Méliuz","Anúncio","Ad","Começa numa situação de casa e apresenta o app.","Starts with a moment at home and introduces the app."]
   ],
@@ -548,7 +550,7 @@ const DADOS = {
     ["Skincare","Skincare",[["c:f9b222b245c4dd2c0a42f16c741eb43d","Dove","Storytelling","Storytelling"],["c:ee452cf96938a2235e057efd0a5cc867","Nivea","Teste de 12 horas","12-hour test"],["../midia/nivea-nova.mp4","Nivea","Review","Review"],["c:78fb3bb601082b7e2e69c11627c6d313","Rite","Demonstração","Demo"],["c:f64b408590cb635b920a8ec7ef57a488","Garnier","Depoimento","Testimonial"],["c:4f6e8528da895c945916fb58b21c9289","Medicube","Sensorial","Sensory"]]],
     ["Cabelo","Hair care",[["../midia/colorwow-tutorial.mp4","Color Wow","Tutorial","Tutorial"],["c:18343fa9deb475a16c15498b8f7b1757","Dove","Storytelling","Storytelling"],["../midia/grwm-penteado-natalino.mp4","Color Wow","GRWM","GRWM"],["c:f22df27222326bfd14d4ac578e5fc312","Seda","Demonstração","Demo"],["c:706f35ecfe2895afa3bea1a08a219170","Color Wow","Antes e depois","Before & after"],["c:3f00e21be7f1bbb675db9f3cfaeb9327","Eudora","Rotina","Routine"],["c:d41f6aae470d47058cdfdfdc85bac1d5","Color Wow","Antes e depois","Before & after"]]],
     ["Tech","Tech",[["0667333c-f980-45d5-b99e-f21a1fc8edfa.mp4","Napper","Problema x solução","Problem x solution"],["7705b7c9-4c59-45c9-ac6b-80cf98584ad9.mp4","Koin","Anúncio","Ad"],["abc36c58-f5d0-4c80-a9cc-3b5ce57382f1.mp4","17V28","Demonstração","Demo"],["ba950fb8-0c00-405b-a62b-19187781686f.mp4","Apple","Unboxing","Unboxing"],["c:7fb36f726597a1586050175aa477915c","Apple","Unboxing","Unboxing"]]],
-    ["Bem-estar","Wellness",[["../midia/queima-diaria.mp4","Queima Diária","Anúncio","Ad"],["5d71874a-1422-42b1-ae11-c61c450a1781.mp4","NoWay","Depoimento","Testimonial"],["ed31cf6c-8086-457e-8ae3-bf859a398e80.mp4","Turbinei","Vlog","Vlog"],["a0244735-5ad1-4ad4-be5a-8e38ca4e760c.mp4","Pink Urban","GRWM","GRWM"]]],
+    ["Bem-estar","Wellness",[["5d71874a-1422-42b1-ae11-c61c450a1781.mp4","NoWay","Depoimento","Testimonial"],["ed31cf6c-8086-457e-8ae3-bf859a398e80.mp4","Turbinei","Vlog","Vlog"],["a0244735-5ad1-4ad4-be5a-8e38ca4e760c.mp4","Pink Urban","GRWM","GRWM"]]],
     ["Casa","Home",[["a2d69349-4507-4586-b046-fdeba2b90c46.mp4","CIF","Antes e depois","Before & after"],["800d5f9e-1382-48d2-9f79-ed9250472f13.mp4","Morada Móveis","Problema x solução","Problem x solution"],["050f73f0-d557-4fcb-a767-9c2f6d72eed9.mp4","IVIVI","Problema x solução","Problem x solution"],["c:d5d9fbbd2c1ee0ed6cf6593cbd3f8d05","IVIVI","POV","POV"]]],
     ["Experiências","Experiences",[["bb5a0177-184e-45e7-9efa-d08440978fca.mp4","Adcos","Nativo","Native"],["c:63402f8b03ee25bb8cfab7c703352082","Villa Toscana","Descoberta","Discovery"],["c:f349b80d10d9143759c9556d1ee6f358","Don Cream","Vlog","Vlog"]]],
     ["Alimentos & bebidas","Food & drinks",[["c:ff341acfd46f79112d8a12332ceaf222","Coca-Cola","Storytelling","Storytelling"],["c:2f39035442fe3e80844a5f3c9ae7f0b2","Gallo","Storytelling","Storytelling"],["../midia/doncream-black.mp4","Don Cream","Anúncio","Ad"]]],
