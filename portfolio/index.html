@@ -619,8 +619,7 @@ function video(arq, nome) {
 }
 const destaques = () => $("#g-destaques").replaceChildren(...DADOS.destaques.map(([arq, nome, f, fen, t, ten]) =>
   el("article", { className: "case" },
-    el("div", { className: "moldura" }, video(arq, nome), logo(nome, "selo"), el("span", { className: "marca-formato", textContent: en ? fen : f })),
-    el("h3", { textContent: nome }))));
+    el("div", { className: "moldura" }, video(arq, nome), logo(nome, "selo"), el("span", { className: "marca-formato", textContent: en ? fen : f })))));
 
 function porNicho() {
   $("#chips").replaceChildren(...DADOS.nichos.map(([pt, ing], i) => {
