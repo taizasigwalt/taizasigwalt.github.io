@@ -245,6 +245,9 @@ nav .logo .estrela{color:var(--ouro);font-size:13px;margin-left:6px;vertical-ali
 @keyframes cintila{0%,100%{opacity:.12;transform:scale(.8)}50%{opacity:.85;transform:scale(1.15)}}
 .capa h1{text-shadow:0 2px 24px #0006,0 0 1px var(--ouro-claro)}
 .capa .btn{background:var(--off);color:var(--vinho);border-color:var(--ouro)}
+.capa-botoes{display:flex;flex-wrap:wrap;gap:12px}
+.capa .btn.alt{background:#150c0866;color:var(--off);border-color:var(--ouro-claro)}
+@media(max-width:860px){.capa .btn.alt{background:none;color:var(--vinho);border-color:var(--vinho)}}
 .faixa.escura{border-block:1.5px solid var(--ouro)}
 .contato{border-top:10px solid var(--ouro);background:radial-gradient(circle at 20% 20%,#e3cb9714 0 2px,transparent 3px) 0 0/46px 46px,radial-gradient(circle at 70% 60%,#e3cb970f 0 1.5px,transparent 2.5px) 0 0/62px 62px,var(--vinho)}
 .festas{color:var(--ouro-claro);font:italic 500 18px Fraunces,Georgia,serif;letter-spacing:.04em;margin-bottom:8px}
@@ -296,7 +299,10 @@ nav .logo .estrela{color:var(--ouro);font-size:13px;margin-left:6px;vertical-ali
     <h1>Taíza<br>Sigwalt</h1>
     <p class="sub" data-en="Real videos that build trust and sell.">Vídeos reais que geram confiança e vendem.</p>
     <ul class="nums"><li data-en="25+ brands">+25 marcas</li><li data-en="159K views/month">159 mil views/mês</li></ul>
-    <a class="btn" href="#contato" data-en="I want to create with Tai">Quero criar com a Tai</a>
+    <div class="capa-botoes">
+      <a class="btn" href="#contato" data-en="I want to create with Tai">Quero criar com a Tai</a>
+      <a class="btn alt" href="../tech/" data-en="Got an app? See my Tech UGC →">Tem um app? Veja meu UGC Tech →</a>
+    </div>
   </div>
 </header>
 
